@@ -5,18 +5,18 @@
     "plugins": [
       {
         "id": "lyrics",
-        "version": "1.0.0",
-        "file": "lyrics-1.0.0.nvl",
+        "version": "1.0.1",
+        "file": "lyrics-1.0.1.nvl",
         "size": 436707,
-        "sha256": "af265978f5000076d242fe4857f262357e7ebb0a6fe09318f53dccd70ebd9e48",
+        "sha256": "3245236f79a84a2f3e2483b152b92e9178afcefd3891a73b00bf63780f9b4841",
         "manifest": {
           "category": "media",
           "code": {
             "file": "lyrics.dll",
-            "sha256": "4440ce0034d90ef5aa1ae373c5c6661eee2d64e627d91627b3fac06ddd1b5883"
+            "sha256": "675e25adf51d09540fdb5c0356688f6bbbd38fb1c1e4c095968b7dc4e9d97085"
           },
           "color": "#93e4c8",
-          "date": "2026-11-29",
+          "date": "2026-11-30",
           "description": "The words of the song playing, line by line, on the island (from LRCLIB)",
           "descriptionAr": "كلمات الأغنية التي تعمل، سطرًا بسطر، على الجزيرة",
           "developer": {
@@ -92,24 +92,24 @@
             "words"
           ],
           "trust": "amertech",
-          "version": "1.0.0"
+          "version": "1.0.1"
         },
-        "sig": "jH3+N8jj8+BR1Hdm78rQJXoudhkUHJ1sF7biL/TLLKCgabpM4QybrV5HEgD6Ah6z1ku9JY8Wq7Dp1icMGVd1DQ=="
+        "sig": "Bvd5Rc2zb/IP4cd3A5lPwJw03gzMDpjxoYCJ/6JnMqeerYn54B4XNApVNBQtZ1QMtbzrqX4i5UXLbMlOhbbLDA=="
       },
       {
         "id": "makkah",
-        "version": "1.0.0",
-        "file": "makkah-1.0.0.nvl",
+        "version": "1.0.1",
+        "file": "makkah-1.0.1.nvl",
         "size": 505129,
-        "sha256": "0592e8084d755c6a7caaa90c3da02bf14d0aa79bf7579732d5c1fbeb19da084d",
+        "sha256": "dabefe65649f1daf1892eae90d0b5a583308847c0a19293ebcd6aa1631bacca8",
         "manifest": {
           "category": "islamic",
           "code": {
             "file": "makkah.dll",
-            "sha256": "a565eca6a2fbb4bade95d906fb67a5c794a11dd3d28e14fcf7041c6c47b819e8"
+            "sha256": "67f28b9e74f830b644e6e34ffc4d8fe72b179946574bfb877f487d2750bd7919"
           },
           "color": "#93e4c8",
-          "date": "2026-11-29",
+          "date": "2026-11-30",
           "description": "Prayer times, Quran Radio and the verse and dhikr reminders on the island",
           "descriptionAr": "مواقيت الصلاة وإذاعة القرآن وتذكير الآيات على الجزيرة",
           "developer": {
@@ -165,9 +165,9 @@
             "radio"
           ],
           "trust": "amertech",
-          "version": "1.0.0"
+          "version": "1.0.1"
         },
-        "sig": "3svGcWXLE4FEtsv85nVCv5AR6UEItsd7sDWsMwNNKS+2gTw9e1xpEDp89TTXu1Mu/eqs2+mhiWUx4XhPheLuDw=="
+        "sig": "oL/5TMMk91OjHrNtn2gMRNfWOnSeZxIf59i0fTG4xsUMMxxvJpBeAdcOOW30QI+5EytQDWzBAnIhZbKly8R7Ag=="
       },
       {
         "id": "pomodoro",
@@ -326,5 +326,5 @@
     ],
     "revoked": []
   },
-  "sig": "JZmHctdlGEuFoRdqcfKw/B0VlUIGzb3AuTJNLmX1CdUq4JmIT0WepDbuu2U2AqaeP6iU4uapa8yxtOvJrrAeCw=="
+  "sig": "xpa3CUqCdURGz5sTfbpgUMKpVXf8DfBWyfTdb1zqCEoEXrWlcN1gzqnX+s0opNfsGGDsPztg2AIou5kOOYoqBg=="
 }
