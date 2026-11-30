@@ -1,0 +1,330 @@
+{
+  "catalog": {
+    "v": 1,
+    "date": "2026-11-30",
+    "plugins": [
+      {
+        "id": "lyrics",
+        "version": "1.0.0",
+        "file": "lyrics-1.0.0.nvl",
+        "size": 436707,
+        "sha256": "af265978f5000076d242fe4857f262357e7ebb0a6fe09318f53dccd70ebd9e48",
+        "manifest": {
+          "category": "media",
+          "code": {
+            "file": "lyrics.dll",
+            "sha256": "4440ce0034d90ef5aa1ae373c5c6661eee2d64e627d91627b3fac06ddd1b5883"
+          },
+          "color": "#93e4c8",
+          "date": "2026-11-29",
+          "description": "The words of the song playing, line by line, on the island (from LRCLIB)",
+          "descriptionAr": "كلمات الأغنية التي تعمل، سطرًا بسطر، على الجزيرة",
+          "developer": {
+            "name": "AmerTech"
+          },
+          "features": [
+            "Synced line by line, filled word by word",
+            "Arabic and English, right to left when Arabic",
+            "Takes the song's colours from its album art",
+            "Stays through the music; the small island when paused"
+          ],
+          "featuresAr": [
+            "متزامنة سطرًا بسطر، وتتلوّن كلمة كلمة",
+            "عربي وإنجليزي، ومن اليمين لليسار للعربي",
+            "تأخذ ألوان الأغنية من صورة الألبوم",
+            "تبقى مع الموسيقى، والجزيرة الصغيرة عند الإيقاف"
+          ],
+          "files": [
+            {
+              "name": "cover.png",
+              "sha256": "1c74b51fc2015c6081148dccd025997ab045608a4c59a1cc64f102ce8956e2fa"
+            },
+            {
+              "name": "shot-1.png",
+              "sha256": "52a52f6b81ea2a47c96545e83056db0cc09166ce00fe2b031fe731b016c0ef73"
+            },
+            {
+              "name": "shot-2.png",
+              "sha256": "defbc81f4869b06e416c02905ce72b580f59479572c6304cbaeb3d0d4ef5dc1b"
+            },
+            {
+              "name": "shot-3.png",
+              "sha256": "616c202bfee26e70b29f4d3e000c88acc2acff89f347ae2936efd181753ec12a"
+            }
+          ],
+          "id": "lyrics",
+          "images": {
+            "cover": "cover.png",
+            "shots": [
+              "shot-1.png",
+              "shot-2.png",
+              "shot-3.png"
+            ]
+          },
+          "kind": "code",
+          "memory": "≈ 0.5 MB",
+          "name": "Lyrics",
+          "permissions": [
+            {
+              "hosts": [
+                "lrclib.net"
+              ],
+              "kind": "internet",
+              "why": "to find the words",
+              "whyAr": "للبحث عن الكلمات"
+            },
+            {
+              "kind": "media",
+              "why": "to follow the song",
+              "whyAr": "لمتابعة الأغنية"
+            },
+            {
+              "kind": "files",
+              "why": "the words it saved",
+              "whyAr": "الكلمات المحفوظة"
+            }
+          ],
+          "tab": {
+            "icon": "M4 6h16M4 12h10M4 18h13"
+          },
+          "tags": [
+            "music",
+            "words"
+          ],
+          "trust": "amertech",
+          "version": "1.0.0"
+        },
+        "sig": "jH3+N8jj8+BR1Hdm78rQJXoudhkUHJ1sF7biL/TLLKCgabpM4QybrV5HEgD6Ah6z1ku9JY8Wq7Dp1icMGVd1DQ=="
+      },
+      {
+        "id": "makkah",
+        "version": "1.0.0",
+        "file": "makkah-1.0.0.nvl",
+        "size": 505129,
+        "sha256": "0592e8084d755c6a7caaa90c3da02bf14d0aa79bf7579732d5c1fbeb19da084d",
+        "manifest": {
+          "category": "islamic",
+          "code": {
+            "file": "makkah.dll",
+            "sha256": "a565eca6a2fbb4bade95d906fb67a5c794a11dd3d28e14fcf7041c6c47b819e8"
+          },
+          "color": "#93e4c8",
+          "date": "2026-11-29",
+          "description": "Prayer times, Quran Radio and the verse and dhikr reminders on the island",
+          "descriptionAr": "مواقيت الصلاة وإذاعة القرآن وتذكير الآيات على الجزيرة",
+          "developer": {
+            "name": "AmerTech"
+          },
+          "features": [
+            "Prayer times worked out on this PC, with a reminder before each",
+            "Quran Radio: 178 stations and each reciter's surahs",
+            "Search a surah by name, alone or with a reciter",
+            "A surah goes on from where it stopped; ±30 s",
+            "A verse, dhikr or du'a on the island every few minutes"
+          ],
+          "featuresAr": [
+            "مواقيت الصلاة محسوبة على جهازك، مع تذكير قبل كل صلاة",
+            "إذاعة القرآن: 178 محطة وسور كل قارئ",
+            "ابحث عن سورة باسمها، وحدها أو مع قارئ",
+            "السورة تكمل من حيث توقفت؛ ±30 ثانية",
+            "آية أو ذكر أو دعاء على الجزيرة كل بضع دقائق"
+          ],
+          "files": [],
+          "id": "makkah",
+          "kind": "code",
+          "memory": "≈ 2 MB",
+          "name": "Makkah",
+          "permissions": [
+            {
+              "hosts": [
+                "ipwho.is",
+                "Quran radio servers"
+              ],
+              "kind": "internet",
+              "why": "your city for the prayer times; the radio",
+              "whyAr": "مدينتك لمواقيت الصلاة؛ والإذاعة"
+            },
+            {
+              "kind": "audio",
+              "why": "to play the radio",
+              "whyAr": "لتشغيل الإذاعة"
+            },
+            {
+              "kind": "files",
+              "why": "your settings and stars",
+              "whyAr": "إعداداتك والمفضلة"
+            }
+          ],
+          "tab": {
+            "icon": "M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7Z",
+            "label": "Makkah"
+          },
+          "tags": [
+            "prayer",
+            "quran",
+            "radio"
+          ],
+          "trust": "amertech",
+          "version": "1.0.0"
+        },
+        "sig": "3svGcWXLE4FEtsv85nVCv5AR6UEItsd7sDWsMwNNKS+2gTw9e1xpEDp89TTXu1Mu/eqs2+mhiWUx4XhPheLuDw=="
+      },
+      {
+        "id": "pomodoro",
+        "version": "1.0.0",
+        "file": "pomodoro-1.0.0.nvl",
+        "size": 232114,
+        "sha256": "685c7df19ae3fc1dec96a4bba4a02045098d15d1de1b5f6ad1d5eeae4319f669",
+        "manifest": {
+          "category": "productivity",
+          "code": {
+            "file": "pomodoro.dll",
+            "sha256": "7f6479721a58b6494cef4a214e0c2c7fb4e635566dd7e9dd21288caca20af092"
+          },
+          "color": "#fb923c",
+          "date": "2026-11-25",
+          "description": "Focus sessions on the island: 25 min of focus, a break, a long break after 4; reminders wait while you focus",
+          "descriptionAr": "جولات تركيز واستراحات، وهدوء أثناء العمل",
+          "developer": {
+            "name": "AmerTech"
+          },
+          "features": [
+            "Focus rounds and breaks on the island",
+            "Reminders and notifications wait while you focus",
+            "Today's chart and your sessions"
+          ],
+          "featuresAr": [
+            "جولات تركيز واستراحات على الجزيرة",
+            "التذكيرات والإشعارات تنتظر أثناء التركيز",
+            "رسم يومك وجلساتك"
+          ],
+          "files": [],
+          "id": "pomodoro",
+          "kind": "code",
+          "memory": "≈ 0.1 MB",
+          "name": "Pomodoro",
+          "permissions": [
+            {
+              "kind": "files",
+              "why": "your sessions",
+              "whyAr": "جلساتك"
+            }
+          ],
+          "tab": {
+            "icon": "M4 14a8 7 0 1 0 16 0a8 7 0 1 0-16 0M12 7V4M9 5.5 12 7l3-1.5",
+            "label": "Pomodoro"
+          },
+          "tags": [
+            "focus"
+          ],
+          "trust": "amertech",
+          "version": "1.0.0"
+        },
+        "sig": "DeHV9LnFypf9vNBh42VEY0fQ9UkABpZRz5aOTxtCtcuL5abKGQB9Xj8LA6u0TiFVDd3Bwn2N/9IHSCI2L2WsDA=="
+      },
+      {
+        "id": "tasks",
+        "version": "1.0.0",
+        "file": "tasks-1.0.0.nvl",
+        "size": 243294,
+        "sha256": "8df385b6c950d33552912ce8ba7121ec68bb13abd4286d21417bdf127cab298c",
+        "manifest": {
+          "category": "productivity",
+          "code": {
+            "file": "tasks.dll",
+            "sha256": "3795b50d5f6edaf0ee0293167ca5de9aafdf8d371f6813f4c20f1346da3e82cf"
+          },
+          "color": "#78aaff",
+          "date": "2026-11-25",
+          "description": "A to-do list on the island: due times, reminders and priority tags",
+          "descriptionAr": "يومك على الجزيرة: ما عليك الآن، والتذكيرات",
+          "developer": {
+            "name": "AmerTech"
+          },
+          "features": [
+            "What to do now, on the island",
+            "Reminders as cards, with snooze",
+            "A board for your days in its window"
+          ],
+          "featuresAr": [
+            "ما عليك الآن، على الجزيرة",
+            "التذكيرات كبطاقات، مع التأجيل",
+            "لوحة لأيامك في نافذتها"
+          ],
+          "files": [],
+          "id": "tasks",
+          "kind": "code",
+          "memory": "≈ 0.2 MB",
+          "name": "Tasks",
+          "permissions": [
+            {
+              "kind": "files",
+              "why": "your tasks",
+              "whyAr": "مهامك"
+            }
+          ],
+          "tab": {
+            "icon": "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11",
+            "label": "Tasks"
+          },
+          "tags": [
+            "todo",
+            "reminders"
+          ],
+          "trust": "amertech",
+          "version": "1.0.0"
+        },
+        "sig": "dKT6pGmdM3j9k9o0EUgcjUa3+AjMAZelp2kDS+tMYf+EpyrnRHl9Q473DMpSAfix9RkMgXnTyFWmQaWt/SA5BQ=="
+      },
+      {
+        "id": "timer",
+        "version": "1.0.0",
+        "file": "timer-1.0.0.nvl",
+        "size": 220653,
+        "sha256": "5d2b739cb462ad12c471a1031d167d272e43f5366c159b93deead865d34ba7fb",
+        "manifest": {
+          "category": "tools",
+          "code": {
+            "file": "timer.dll",
+            "sha256": "90578c2dd4d879f931ca94a5aca30994db7a56135bf39eec233ca6d3ff7009b3"
+          },
+          "color": "#a5b4fc",
+          "date": "2026-11-25",
+          "description": "Timers on the island: quick lengths, a few at once, each named; it rings at the end",
+          "descriptionAr": "مؤقت بقرص يعدّ على الجزيرة المغلقة",
+          "developer": {
+            "name": "AmerTech"
+          },
+          "features": [
+            "A dial timer, set with a turn",
+            "It counts on the closed island",
+            "A card and a sound at its end"
+          ],
+          "featuresAr": [
+            "مؤقت بقرص، يُضبط بلفّة",
+            "يعدّ على الجزيرة المغلقة",
+            "بطاقة وصوت عند انتهائه"
+          ],
+          "files": [],
+          "id": "timer",
+          "kind": "code",
+          "memory": "≈ 0.1 MB",
+          "name": "Timer",
+          "permissions": [],
+          "tab": {
+            "icon": "M20 13a8 8 0 1 1-16 0a8 8 0 1 1 16 0M12 13V9M10 2h4",
+            "label": "Timer"
+          },
+          "tags": [
+            "timer"
+          ],
+          "trust": "amertech",
+          "version": "1.0.0"
+        },
+        "sig": "AANCL44ujcL20kCKT5Ycf71LSmV5CShYjXj8lbpd0a+NP1iWXsI9b25x6EQ75/FMqXeURteH8RsBR3mVh2o4DA=="
+      }
+    ],
+    "revoked": []
+  },
+  "sig": "JZmHctdlGEuFoRdqcfKw/B0VlUIGzb3AuTJNLmX1CdUq4JmIT0WepDbuu2U2AqaeP6iU4uapa8yxtOvJrrAeCw=="
+}
