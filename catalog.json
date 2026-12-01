@@ -1,7 +1,7 @@
 {
   "catalog": {
     "v": 1,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "plugins": [
       {
         "id": "lyrics",
@@ -98,18 +98,18 @@
       },
       {
         "id": "makkah",
-        "version": "1.0.1",
-        "file": "makkah-1.0.1.nvl",
-        "size": 505129,
-        "sha256": "dabefe65649f1daf1892eae90d0b5a583308847c0a19293ebcd6aa1631bacca8",
+        "version": "1.1.0",
+        "file": "makkah-1.1.0.nvl",
+        "size": 511494,
+        "sha256": "e2c89f035162ef8300aa6d955852ec310d29c8a29d08d2750d06590dc039bbfc",
         "manifest": {
           "category": "islamic",
           "code": {
             "file": "makkah.dll",
-            "sha256": "67f28b9e74f830b644e6e34ffc4d8fe72b179946574bfb877f487d2750bd7919"
+            "sha256": "d85321bdb6b6643ecc6d226c7e2d7d5cbc8c41db1e8dece5a9b8b205dd42cf3e"
           },
           "color": "#93e4c8",
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "description": "Prayer times, Quran Radio and the verse and dhikr reminders on the island",
           "descriptionAr": "مواقيت الصلاة وإذاعة القرآن وتذكير الآيات على الجزيرة",
           "developer": {
@@ -120,14 +120,16 @@
             "Quran Radio: 178 stations and each reciter's surahs",
             "Search a surah by name, alone or with a reciter",
             "A surah goes on from where it stopped; ±30 s",
-            "A verse, dhikr or du'a on the island every few minutes"
+            "A verse, dhikr or du'a on the island every few minutes",
+            "The next prayer as a widget on the desktop"
           ],
           "featuresAr": [
             "مواقيت الصلاة محسوبة على جهازك، مع تذكير قبل كل صلاة",
             "إذاعة القرآن: 178 محطة وسور كل قارئ",
             "ابحث عن سورة باسمها، وحدها أو مع قارئ",
             "السورة تكمل من حيث توقفت؛ ±30 ثانية",
-            "آية أو ذكر أو دعاء على الجزيرة كل بضع دقائق"
+            "آية أو ذكر أو دعاء على الجزيرة كل بضع دقائق",
+            "الصلاة القادمة كويدجت على سطح المكتب"
           ],
           "files": [],
           "id": "makkah",
@@ -165,24 +167,34 @@
             "radio"
           ],
           "trust": "amertech",
-          "version": "1.0.1"
+          "version": "1.1.0",
+          "widgets": [
+            {
+              "id": "prayer",
+              "name": "Next prayer",
+              "nameAr": "الصلاة القادمة",
+              "sizes": [
+                "small"
+              ]
+            }
+          ]
         },
-        "sig": "oL/5TMMk91OjHrNtn2gMRNfWOnSeZxIf59i0fTG4xsUMMxxvJpBeAdcOOW30QI+5EytQDWzBAnIhZbKly8R7Ag=="
+        "sig": "+vKuvIF+0/7GbMoh+UPgMisefpLN3fiF5fjseTaersyGvo0Revkq8lh8o7RnxsOZBODzu/Dr5vZb45boH49/Cw=="
       },
       {
         "id": "pomodoro",
-        "version": "1.0.0",
-        "file": "pomodoro-1.0.0.nvl",
-        "size": 232114,
-        "sha256": "685c7df19ae3fc1dec96a4bba4a02045098d15d1de1b5f6ad1d5eeae4319f669",
+        "version": "1.1.0",
+        "file": "pomodoro-1.1.0.nvl",
+        "size": 238522,
+        "sha256": "e30cee657b6e2aa2423f006edd47b2e35471cb1992a075ca9bef28e2d284f866",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "pomodoro.dll",
-            "sha256": "7f6479721a58b6494cef4a214e0c2c7fb4e635566dd7e9dd21288caca20af092"
+            "sha256": "077254ef4070b85e0ad284a106303fd2555bea5e46becfdc60b1f730c3cb7d18"
           },
           "color": "#fb923c",
-          "date": "2026-11-25",
+          "date": "2026-12-01",
           "description": "Focus sessions on the island: 25 min of focus, a break, a long break after 4; reminders wait while you focus",
           "descriptionAr": "جولات تركيز واستراحات، وهدوء أثناء العمل",
           "developer": {
@@ -191,12 +203,14 @@
           "features": [
             "Focus rounds and breaks on the island",
             "Reminders and notifications wait while you focus",
-            "Today's chart and your sessions"
+            "Today's chart and your sessions",
+            "Its widget on the desktop; a task from Tasks, ticked when done"
           ],
           "featuresAr": [
             "جولات تركيز واستراحات على الجزيرة",
             "التذكيرات والإشعارات تنتظر أثناء التركيز",
-            "رسم يومك وجلساتك"
+            "رسم يومك وجلساتك",
+            "ويدجت على سطح المكتب؛ مهمة من المهام تُعلَّم عند انتهائها"
           ],
           "files": [],
           "id": "pomodoro",
@@ -218,24 +232,34 @@
             "focus"
           ],
           "trust": "amertech",
-          "version": "1.0.0"
+          "version": "1.1.0",
+          "widgets": [
+            {
+              "id": "focus",
+              "name": "Pomodoro",
+              "nameAr": "بومودورو",
+              "sizes": [
+                "small"
+              ]
+            }
+          ]
         },
-        "sig": "DeHV9LnFypf9vNBh42VEY0fQ9UkABpZRz5aOTxtCtcuL5abKGQB9Xj8LA6u0TiFVDd3Bwn2N/9IHSCI2L2WsDA=="
+        "sig": "5giIrW91qOcg+X7hpNbxuNTBzTyjWCdecu/xN1F8Ke03yY2sXrMGNPPwROGJIElgdHi+S9dUAwnpOR63W5Y/AA=="
       },
       {
         "id": "tasks",
-        "version": "1.0.0",
-        "file": "tasks-1.0.0.nvl",
-        "size": 243294,
-        "sha256": "8df385b6c950d33552912ce8ba7121ec68bb13abd4286d21417bdf127cab298c",
+        "version": "1.1.0",
+        "file": "tasks-1.1.0.nvl",
+        "size": 257904,
+        "sha256": "a80faf641a4569b6c00142e392a0f194d3f79bd52abc246ffc927ef3c5855ede",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "tasks.dll",
-            "sha256": "3795b50d5f6edaf0ee0293167ca5de9aafdf8d371f6813f4c20f1346da3e82cf"
+            "sha256": "d59b6095fcb165305d609303c33327b55aa93e95ff197355fbb40e22225de7c8"
           },
           "color": "#78aaff",
-          "date": "2026-11-25",
+          "date": "2026-12-01",
           "description": "A to-do list on the island: due times, reminders and priority tags",
           "descriptionAr": "يومك على الجزيرة: ما عليك الآن، والتذكيرات",
           "developer": {
@@ -244,12 +268,14 @@
           "features": [
             "What to do now, on the island",
             "Reminders as cards, with snooze",
-            "A board for your days in its window"
+            "A board for your days in its window",
+            "Its widget on the desktop: today's tasks, ticked there"
           ],
           "featuresAr": [
             "ما عليك الآن، على الجزيرة",
             "التذكيرات كبطاقات، مع التأجيل",
-            "لوحة لأيامك في نافذتها"
+            "لوحة لأيامك في نافذتها",
+            "ويدجت على سطح المكتب: مهام اليوم، تُعلَّم من هناك"
           ],
           "files": [],
           "id": "tasks",
@@ -272,24 +298,75 @@
             "reminders"
           ],
           "trust": "amertech",
-          "version": "1.0.0"
+          "version": "1.1.0",
+          "widgets": [
+            {
+              "id": "today",
+              "name": "Today's tasks",
+              "nameAr": "مهام اليوم",
+              "options": [
+                {
+                  "choices": [
+                    {
+                      "id": "today",
+                      "label": "Today",
+                      "labelAr": "اليوم"
+                    },
+                    {
+                      "id": "overdue",
+                      "label": "Overdue + today",
+                      "labelAr": "المتأخرة واليوم"
+                    },
+                    {
+                      "id": "all",
+                      "label": "All",
+                      "labelAr": "الكل"
+                    }
+                  ],
+                  "default": "today",
+                  "id": "shows",
+                  "kind": "choice",
+                  "label": "Shows",
+                  "labelAr": "يعرض"
+                },
+                {
+                  "default": true,
+                  "id": "done",
+                  "kind": "switch",
+                  "label": "Show done",
+                  "labelAr": "إظهار المنجزة"
+                },
+                {
+                  "default": true,
+                  "id": "focus",
+                  "kind": "switch",
+                  "label": "Focus button (Pomodoro)",
+                  "labelAr": "زر التركيز (بومودورو)"
+                }
+              ],
+              "sizes": [
+                "wide",
+                "large"
+              ]
+            }
+          ]
         },
-        "sig": "dKT6pGmdM3j9k9o0EUgcjUa3+AjMAZelp2kDS+tMYf+EpyrnRHl9Q473DMpSAfix9RkMgXnTyFWmQaWt/SA5BQ=="
+        "sig": "eLt+M9hU46IZy9lDC9ZOJgmyiJTXRf9AnEgGZREPbkzclWoa/18YEot/8UetEU0dC4qEABrzyRYUhT5pSeNTBA=="
       },
       {
         "id": "timer",
-        "version": "1.0.0",
-        "file": "timer-1.0.0.nvl",
-        "size": 220653,
-        "sha256": "5d2b739cb462ad12c471a1031d167d272e43f5366c159b93deead865d34ba7fb",
+        "version": "1.1.0",
+        "file": "timer-1.1.0.nvl",
+        "size": 236728,
+        "sha256": "e89457d9da646693b213d9084d832f10d8ceea4e09c9ed52de055d5769162436",
         "manifest": {
           "category": "tools",
           "code": {
             "file": "timer.dll",
-            "sha256": "90578c2dd4d879f931ca94a5aca30994db7a56135bf39eec233ca6d3ff7009b3"
+            "sha256": "3a58ae0ec07daa202df6bf8fb0aeabcbde11ec84f3c8723b41b8250fefcde0d4"
           },
           "color": "#a5b4fc",
-          "date": "2026-11-25",
+          "date": "2026-12-01",
           "description": "Timers on the island: quick lengths, a few at once, each named; it rings at the end",
           "descriptionAr": "مؤقت بقرص يعدّ على الجزيرة المغلقة",
           "developer": {
@@ -298,12 +375,14 @@
           "features": [
             "A dial timer, set with a turn",
             "It counts on the closed island",
-            "A card and a sound at its end"
+            "A card and a sound at its end",
+            "Its widget on the desktop, the same timer"
           ],
           "featuresAr": [
             "مؤقت بقرص، يُضبط بلفّة",
             "يعدّ على الجزيرة المغلقة",
-            "بطاقة وصوت عند انتهائه"
+            "بطاقة وصوت عند انتهائه",
+            "ويدجت على سطح المكتب، المؤقت نفسه"
           ],
           "files": [],
           "id": "timer",
@@ -319,12 +398,257 @@
             "timer"
           ],
           "trust": "amertech",
+          "version": "1.1.0",
+          "widgets": [
+            {
+              "accent": 2,
+              "id": "timer",
+              "name": "Timer",
+              "nameAr": "المؤقت",
+              "sizes": [
+                "small"
+              ]
+            }
+          ]
+        },
+        "sig": "1vC4XN54GgPfy7OTb7aMYNE/oe7/vOUHJngjiXyDmVi7CwU8shDWInhhulSBWXlqmE5JT8t9pta5pBnYsl4BCA=="
+      },
+      {
+        "id": "widgets",
+        "version": "1.0.1",
+        "file": "widgets-1.0.1.nvl",
+        "size": 413152,
+        "sha256": "045cc54a065f11e223514506b4b5504435388f7e1424e15c94d4c5b24cedd1b4",
+        "manifest": {
+          "category": "tools",
+          "code": {
+            "file": "widgets.dll",
+            "sha256": "98daa59af0dac7ad81d6ba80cdb4f74e72b4ad1c723d8fbda073af4ca3be200f"
+          },
+          "color": "#93e4c8",
+          "date": "2026-12-01",
+          "description": "Cards on the desktop: a clock, this PC, and the widgets of your other plugins (Tasks, Timer, Pomodoro, the next prayer), each its own colour",
+          "descriptionAr": "بطاقات على سطح المكتب: ساعة، وهذا الجهاز، وويدجات إضافاتك الأخرى (المهام، المؤقت، بومودورو، الصلاة القادمة)، لكل منها لونه",
+          "developer": {
+            "name": "AmerTech"
+          },
+          "features": [
+            "Cards under your windows, dragged anywhere, snapped together",
+            "Each its own size, accent, background and transparency",
+            "The Tasks, Timer and Pomodoro plugins' widgets work with them",
+            "A clock with the Hijri date, and this PC"
+          ],
+          "featuresAr": [
+            "بطاقات تحت نوافذك، تُسحب لأي مكان وتلتصق ببعضها",
+            "لكل منها حجمه ولونه وخلفيته وشفافيتها",
+            "ويدجات المهام والمؤقت وبومودورو تعمل معها",
+            "ساعة بالتاريخ الهجري، وهذا الجهاز"
+          ],
+          "files": [
+            {
+              "name": "cover.png",
+              "sha256": "2e29722b9ba2332faffc4766de842dfafab5a68573985af82590026fdcf2f7fb"
+            },
+            {
+              "name": "shot-1.png",
+              "sha256": "e1a360870978a4b1e8a34cb9844164c26c77e85615d553a3008922392fc0d3c5"
+            },
+            {
+              "name": "shot-2.png",
+              "sha256": "d8f18c7bb612c572cf866a159b78b73153ae57fca16695f1bfbda58a2702a44f"
+            },
+            {
+              "name": "shot-3.png",
+              "sha256": "7ed56632f6ebdccd066eb089c5d009823004a19e6521ba3a0863e7b2e35b07dd"
+            }
+          ],
+          "id": "widgets",
+          "images": {
+            "cover": "cover.png",
+            "shots": [
+              "shot-1.png",
+              "shot-2.png",
+              "shot-3.png"
+            ]
+          },
+          "kind": "code",
+          "memory": "≈ 0.3 MB + 0.3 MB a widget",
+          "name": "Widgets",
+          "permissions": [
+            {
+              "kind": "files",
+              "why": "where the widgets are",
+              "whyAr": "أماكن الويدجات"
+            }
+          ],
+          "tab": {
+            "icon": "M4.5 3h4A1.5 1.5 0 0 1 10 4.5v4A1.5 1.5 0 0 1 8.5 10h-4A1.5 1.5 0 0 1 3 8.5v-4A1.5 1.5 0 0 1 4.5 3zM15.5 3h4A1.5 1.5 0 0 1 21 4.5v4a1.5 1.5 0 0 1-1.5 1.5h-4A1.5 1.5 0 0 1 14 8.5v-4A1.5 1.5 0 0 1 15.5 3zM4.5 14h4a1.5 1.5 0 0 1 1.5 1.5v4A1.5 1.5 0 0 1 8.5 21h-4A1.5 1.5 0 0 1 3 19.5v-4A1.5 1.5 0 0 1 4.5 14zM15.5 14h4a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-4a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5z"
+          },
+          "tags": [
+            "widgets",
+            "desktop",
+            "clock"
+          ],
+          "trust": "amertech",
+          "version": "1.0.1",
+          "widgets": [
+            {
+              "id": "clock",
+              "name": "Clock",
+              "nameAr": "الساعة",
+              "options": [
+                {
+                  "default": false,
+                  "id": "h24",
+                  "kind": "switch",
+                  "label": "24-hour",
+                  "labelAr": "نظام 24 ساعة"
+                },
+                {
+                  "default": false,
+                  "id": "sec",
+                  "kind": "switch",
+                  "label": "Seconds",
+                  "labelAr": "الثواني"
+                },
+                {
+                  "default": true,
+                  "id": "hijri",
+                  "kind": "switch",
+                  "label": "Hijri date",
+                  "labelAr": "التاريخ الهجري"
+                }
+              ],
+              "sizes": [
+                "small",
+                "wide"
+              ]
+            },
+            {
+              "id": "pc",
+              "name": "This PC",
+              "nameAr": "هذا الجهاز",
+              "options": [
+                {
+                  "default": true,
+                  "id": "net",
+                  "kind": "switch",
+                  "label": "The internet line",
+                  "labelAr": "سطر الإنترنت"
+                }
+              ],
+              "sizes": [
+                "wide"
+              ]
+            }
+          ]
+        },
+        "sig": "kOSJzvuq9Bv/wNd6kQv1aQCZHH/dceKLQ4lGn43VdF/A6/L+vdrDtSMRWjiOYutgLvr9vbxgNWB2w/jvFgELAA=="
+      },
+      {
+        "id": "youtube",
+        "version": "1.0.0",
+        "file": "youtube-1.0.0.nvl",
+        "size": 606433,
+        "sha256": "c7dbe60fe1b078f796ce5c95e1cb26838909d9cdca32f0711a906fd4c2542095",
+        "manifest": {
+          "category": "media",
+          "code": {
+            "file": "youtube.dll",
+            "sha256": "5b2974053f31af8425f87c9799392fd68b788855a0ac0174e82c0261e3bfd8af"
+          },
+          "color": "#93e4c8",
+          "date": "2026-12-01",
+          "description": "Save the YouTube video playing: a quality, its sound only, or its subtitles",
+          "descriptionAr": "احفظ فيديو يوتيوب الذي يعمل: بجودة تختارها، أو صوته فقط، أو ترجمته",
+          "developer": {
+            "name": "AmerTech"
+          },
+          "features": [
+            "A Download capsule in the Media tab, no tab of its own",
+            "Each quality the video has, with its size",
+            "Audio only as M4A or MP3",
+            "Subtitles as SRT, or the words only as TXT"
+          ],
+          "featuresAr": [
+            "كبسولة تنزيل في تبويب الوسائط، بلا تبويب خاص",
+            "كل جودة للفيديو، مع حجمها",
+            "الصوت فقط بصيغة M4A أو MP3",
+            "الترجمة بصيغة SRT، أو الكلمات فقط بصيغة TXT"
+          ],
+          "files": [
+            {
+              "name": "cover.png",
+              "sha256": "0953d6e9ceba1f7a6a71bdc77bb86f129738e36dd8f1bbfc9dfbad025862b850"
+            },
+            {
+              "name": "shot-1.png",
+              "sha256": "6678d523387f8f31a68507879545f759d247a031466551f5c1dd287d242fa91e"
+            },
+            {
+              "name": "shot-2.png",
+              "sha256": "fcd23578ca8cd8b2858708c4029655dc74674bf20e70b67f45e15a0b0b68c074"
+            },
+            {
+              "name": "shot-3.png",
+              "sha256": "bd6786563a9e515f8f09a26b59816bc1540a624c62ec127417a04260101c80d3"
+            }
+          ],
+          "id": "youtube",
+          "images": {
+            "cover": "cover.png",
+            "shots": [
+              "shot-1.png",
+              "shot-2.png",
+              "shot-3.png"
+            ]
+          },
+          "kind": "code",
+          "memory": "≈ 0.8 MB",
+          "name": "YouTube Download",
+          "permissions": [
+            {
+              "hosts": [
+                "youtube.com",
+                "googlevideo.com",
+                "github.com",
+                "gyan.dev"
+              ],
+              "kind": "internet",
+              "why": "to read the video and bring its tools down",
+              "whyAr": "لقراءة الفيديو وتنزيل أدواته"
+            },
+            {
+              "kind": "media",
+              "why": "to know a browser plays a video",
+              "whyAr": "لمعرفة أن المتصفح يشغّل فيديو"
+            },
+            {
+              "kind": "tools",
+              "why": "yt-dlp, Deno and ffmpeg, from their own sites",
+              "whyAr": "yt-dlp و Deno و ffmpeg، من مواقعها"
+            },
+            {
+              "kind": "downloads",
+              "why": "where it saves",
+              "whyAr": "حيث يحفظ"
+            }
+          ],
+          "tab": {
+            "icon": "M12 3v12M7 10l5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
+          },
+          "tags": [
+            "youtube",
+            "download",
+            "video"
+          ],
+          "trust": "amertech",
           "version": "1.0.0"
         },
-        "sig": "AANCL44ujcL20kCKT5Ycf71LSmV5CShYjXj8lbpd0a+NP1iWXsI9b25x6EQ75/FMqXeURteH8RsBR3mVh2o4DA=="
+        "sig": "+gAlL4SpbMg3jfYLmErSyPCbHz69AHQ1aZ0ldGtrbyw62Yl3pDaMevDKtVY2UK9WYJ6tyRKUYy3mrkZsX9wBDA=="
       }
     ],
     "revoked": []
   },
-  "sig": "xpa3CUqCdURGz5sTfbpgUMKpVXf8DfBWyfTdb1zqCEoEXrWlcN1gzqnX+s0opNfsGGDsPztg2AIou5kOOYoqBg=="
+  "sig": "QZA0vyPEliVrKi7Ni5ehzPZ2n6qIptgQeYmXcK6tBkZT+A4zEP8badmG7w/2h2w68p5Qy5vJKffiWtKa3iXcBA=="
 }
