@@ -98,15 +98,15 @@
       },
       {
         "id": "makkah",
-        "version": "1.1.1",
-        "file": "makkah-1.1.1.nvl",
-        "size": 625158,
-        "sha256": "c3e9e8d6f57bdd5dd58eb602bccd39d72cc3f385194e26e5cddb2a35a1690b30",
+        "version": "1.1.2",
+        "file": "makkah-1.1.2.nvl",
+        "size": 626694,
+        "sha256": "0d96c6d01f5694458f7f3b9458d36e9dae2208541ca0b9cee12176f1150d450e",
         "manifest": {
           "category": "islamic",
           "code": {
             "file": "makkah.dll",
-            "sha256": "7f77ed9b0f298fc1abf133b2accf7dcafabed04109313a282dddccd0fbed9a96"
+            "sha256": "2a24a29e43b76bec2198c9f36702feb17ea35e58934f8da619078010cd2b96e6"
           },
           "color": "#93e4c8",
           "date": "2026-12-01",
@@ -167,7 +167,7 @@
             "radio"
           ],
           "trust": "amertech",
-          "version": "1.1.1",
+          "version": "1.1.2",
           "widgets": [
             {
               "id": "prayer",
@@ -179,7 +179,7 @@
             }
           ]
         },
-        "sig": "7Hst6/gAfM6nVVO0UBzH1a/wy1/4Z9X3oX82D9dF9Xq5fukY6FN87xLxoKYR/E6v5McvQ8lMp43tFLjhhLNCCQ=="
+        "sig": "Wf9CGQjk6R3Z432F/opG4S+4DfvuVhzTpxy54850KGaTfSePLabkUlDZf6X360V3tDs3LIQ1UeX4kUqhb9rGDA=="
       },
       {
         "id": "pomodoro",
@@ -650,5 +650,5 @@
     ],
     "revoked": []
   },
-  "sig": "fTbYlOPJw9nwLCJysYTAtZZ0tNwyHMvgSOlLINUic7RC+ybtCGYsCwZCBHZyLpfToCqxtsWFRVH9TcmIST/xAQ=="
+  "sig": "/5KknB7X2wsBfkuaqGQZmu4BKw+CXwCkGvHxb0xi+YRLek/DhcsfcKL6To+vw4mubtQZmFAwDrP5M3AIKJnhBg=="
 }
