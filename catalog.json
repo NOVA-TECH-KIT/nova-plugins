@@ -1,7 +1,7 @@
 {
   "catalog": {
     "v": 1,
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "plugins": [
       {
         "id": "lyrics",
@@ -648,7 +648,26 @@
         "sig": "e3Wx4Oi6ZisOOojUXsSzsan9+EfoiA4cQbV3yk6JaWqg4K/hPKa/eY5KmorgzseE4veTcqWJ4Y7eddLFlXRrDQ=="
       }
     ],
-    "revoked": []
+    "revoked": [],
+    "app": {
+      "version": "1.9.0",
+      "files": [
+        {
+          "name": "nova.exe",
+          "file": "app/1.9.0/nova.exe",
+          "size": 2254336,
+          "sha256": "87a8a0234f6e07c1c3f190b302c2f3ae60797cf2982bf8bb70d5f9e3d6938d51"
+        },
+        {
+          "name": "nova-plugin-host.exe",
+          "file": "app/1.9.0/nova-plugin-host.exe",
+          "size": 294400,
+          "sha256": "0adeb055e2861b76457cb98f1f4802705915556831b3470be6bb4a3a4dee29c7"
+        }
+      ],
+      "notes": "Nova is now your personal assistant: tasks, focus, prayer times, media and widgets, with a new look and your own colour.",
+      "notesAr": "Nova الآن مساعدك الشخصي: المهام والتركيز ومواقيت الصلاة والوسائط والأدوات، بشكل جديد وبلونك أنت."
+    }
   },
-  "sig": "/5KknB7X2wsBfkuaqGQZmu4BKw+CXwCkGvHxb0xi+YRLek/DhcsfcKL6To+vw4mubtQZmFAwDrP5M3AIKJnhBg=="
+  "sig": "v4ci6oiDKhLLi1K1a5+eB2QJO3qh77BZEH4HBzlY3ETLT0SEG6F/T9P3N3+DWbv3mTSMCXNbZFqha1sT5UgBBQ=="
 }
