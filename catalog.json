@@ -5,15 +5,15 @@
     "plugins": [
       {
         "id": "lyrics",
-        "version": "1.0.1",
-        "file": "lyrics-1.0.1.nvl",
-        "size": 436707,
-        "sha256": "3245236f79a84a2f3e2483b152b92e9178afcefd3891a73b00bf63780f9b4841",
+        "version": "1.0.2",
+        "file": "lyrics-1.0.2.nvl",
+        "size": 532963,
+        "sha256": "ee9e99814d8c790e73240fbef69a756b76505a9d4fdad9fa91004cb2de75af92",
         "manifest": {
           "category": "media",
           "code": {
             "file": "lyrics.dll",
-            "sha256": "675e25adf51d09540fdb5c0356688f6bbbd38fb1c1e4c095968b7dc4e9d97085"
+            "sha256": "a979e68ad380751f777a39bcb0e8dcb27ac55abf83a3856049cba1c48252907a"
           },
           "color": "#93e4c8",
           "date": "2026-11-30",
@@ -92,21 +92,21 @@
             "words"
           ],
           "trust": "amertech",
-          "version": "1.0.1"
+          "version": "1.0.2"
         },
-        "sig": "Bvd5Rc2zb/IP4cd3A5lPwJw03gzMDpjxoYCJ/6JnMqeerYn54B4XNApVNBQtZ1QMtbzrqX4i5UXLbMlOhbbLDA=="
+        "sig": "IHtJgVx7OZr4fUjXokOXnfBi3uAu0uyHe4ZvnZedCQS7ryifWqZdsxKaax2Poy8Adw5K+wnEPtopwT7FKl1kBg=="
       },
       {
         "id": "makkah",
-        "version": "1.1.0",
-        "file": "makkah-1.1.0.nvl",
-        "size": 511494,
-        "sha256": "e2c89f035162ef8300aa6d955852ec310d29c8a29d08d2750d06590dc039bbfc",
+        "version": "1.1.1",
+        "file": "makkah-1.1.1.nvl",
+        "size": 625158,
+        "sha256": "c3e9e8d6f57bdd5dd58eb602bccd39d72cc3f385194e26e5cddb2a35a1690b30",
         "manifest": {
           "category": "islamic",
           "code": {
             "file": "makkah.dll",
-            "sha256": "d85321bdb6b6643ecc6d226c7e2d7d5cbc8c41db1e8dece5a9b8b205dd42cf3e"
+            "sha256": "7f77ed9b0f298fc1abf133b2accf7dcafabed04109313a282dddccd0fbed9a96"
           },
           "color": "#93e4c8",
           "date": "2026-12-01",
@@ -167,7 +167,7 @@
             "radio"
           ],
           "trust": "amertech",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "widgets": [
             {
               "id": "prayer",
@@ -179,19 +179,19 @@
             }
           ]
         },
-        "sig": "+vKuvIF+0/7GbMoh+UPgMisefpLN3fiF5fjseTaersyGvo0Revkq8lh8o7RnxsOZBODzu/Dr5vZb45boH49/Cw=="
+        "sig": "7Hst6/gAfM6nVVO0UBzH1a/wy1/4Z9X3oX82D9dF9Xq5fukY6FN87xLxoKYR/E6v5McvQ8lMp43tFLjhhLNCCQ=="
       },
       {
         "id": "pomodoro",
-        "version": "1.1.0",
-        "file": "pomodoro-1.1.0.nvl",
-        "size": 238522,
-        "sha256": "e30cee657b6e2aa2423f006edd47b2e35471cb1992a075ca9bef28e2d284f866",
+        "version": "1.1.1",
+        "file": "pomodoro-1.1.1.nvl",
+        "size": 335802,
+        "sha256": "fca2d343ecfc86405dbe210f0400f8f32fb9d7b112d7856a88299cf35e2e934e",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "pomodoro.dll",
-            "sha256": "077254ef4070b85e0ad284a106303fd2555bea5e46becfdc60b1f730c3cb7d18"
+            "sha256": "3ccd336c474955ad96f3c87f1ac0847ebbb0c6ac27ea61c742f51947ea1a183a"
           },
           "color": "#fb923c",
           "date": "2026-12-01",
@@ -232,7 +232,7 @@
             "focus"
           ],
           "trust": "amertech",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "widgets": [
             {
               "id": "focus",
@@ -244,19 +244,19 @@
             }
           ]
         },
-        "sig": "5giIrW91qOcg+X7hpNbxuNTBzTyjWCdecu/xN1F8Ke03yY2sXrMGNPPwROGJIElgdHi+S9dUAwnpOR63W5Y/AA=="
+        "sig": "0a2Rxwj7uFcz+bDj7S4BHsERWgBnaIZ0pa6cNX+jl2NiIcPeH8ekGq4qWcvsvcOBknluMizCz4rl5bpB8NGIDw=="
       },
       {
         "id": "tasks",
-        "version": "1.1.0",
-        "file": "tasks-1.1.0.nvl",
-        "size": 257904,
-        "sha256": "a80faf641a4569b6c00142e392a0f194d3f79bd52abc246ffc927ef3c5855ede",
+        "version": "1.1.1",
+        "file": "tasks-1.1.1.nvl",
+        "size": 355184,
+        "sha256": "8ad074f59ccd038291f9544d867fb862c2604ecb123583b9a4643ca9d1fc04d9",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "tasks.dll",
-            "sha256": "d59b6095fcb165305d609303c33327b55aa93e95ff197355fbb40e22225de7c8"
+            "sha256": "435579b8a085090d1148f2f4e6f40e640b109c4f9bdcea4e25cf15c76a2236a1"
           },
           "color": "#78aaff",
           "date": "2026-12-01",
@@ -298,7 +298,7 @@
             "reminders"
           ],
           "trust": "amertech",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "widgets": [
             {
               "id": "today",
@@ -351,19 +351,19 @@
             }
           ]
         },
-        "sig": "eLt+M9hU46IZy9lDC9ZOJgmyiJTXRf9AnEgGZREPbkzclWoa/18YEot/8UetEU0dC4qEABrzyRYUhT5pSeNTBA=="
+        "sig": "FLn4Gh2y7lHSHPN725KdfpYIhaaIY8JTr1OmNg4YmSUrL/oPITQA5ngX4UvKEOY5xxgoeXSbqN+77MV0cxcjBQ=="
       },
       {
         "id": "timer",
-        "version": "1.1.0",
-        "file": "timer-1.1.0.nvl",
-        "size": 236728,
-        "sha256": "e89457d9da646693b213d9084d832f10d8ceea4e09c9ed52de055d5769162436",
+        "version": "1.1.1",
+        "file": "timer-1.1.1.nvl",
+        "size": 334008,
+        "sha256": "eb1a10e2ed5326c827b8a7c9e659319094cee7aa6202c7804f6a19b28bab7b1b",
         "manifest": {
           "category": "tools",
           "code": {
             "file": "timer.dll",
-            "sha256": "3a58ae0ec07daa202df6bf8fb0aeabcbde11ec84f3c8723b41b8250fefcde0d4"
+            "sha256": "47f7c4ccd3f8af3697288e4e2ae55cb98be5c397492c54065d66c10d866581c3"
           },
           "color": "#a5b4fc",
           "date": "2026-12-01",
@@ -398,7 +398,7 @@
             "timer"
           ],
           "trust": "amertech",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "widgets": [
             {
               "accent": 2,
@@ -411,19 +411,19 @@
             }
           ]
         },
-        "sig": "1vC4XN54GgPfy7OTb7aMYNE/oe7/vOUHJngjiXyDmVi7CwU8shDWInhhulSBWXlqmE5JT8t9pta5pBnYsl4BCA=="
+        "sig": "dlQM2lnM4H6TkTscc9kCRSgmyQZ1BIq/0ZxkjFcZarfTON/z4vV7rJ5HuNduBiZj1m1Y1Y8bGzGImgql/EnACg=="
       },
       {
         "id": "widgets",
-        "version": "1.0.1",
-        "file": "widgets-1.0.1.nvl",
-        "size": 413152,
-        "sha256": "045cc54a065f11e223514506b4b5504435388f7e1424e15c94d4c5b24cedd1b4",
+        "version": "1.0.2",
+        "file": "widgets-1.0.2.nvl",
+        "size": 510944,
+        "sha256": "d85d79c302127c1bd683cc174f473c75a7c6af3be903ee432d558271d6320b65",
         "manifest": {
           "category": "tools",
           "code": {
             "file": "widgets.dll",
-            "sha256": "98daa59af0dac7ad81d6ba80cdb4f74e72b4ad1c723d8fbda073af4ca3be200f"
+            "sha256": "b27eaa84a9a6de5e62ff21185607f4f8327a78001283e7f58fee2702b980c2f6"
           },
           "color": "#93e4c8",
           "date": "2026-12-01",
@@ -490,7 +490,7 @@
             "clock"
           ],
           "trust": "amertech",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "widgets": [
             {
               "id": "clock",
@@ -543,19 +543,19 @@
             }
           ]
         },
-        "sig": "kOSJzvuq9Bv/wNd6kQv1aQCZHH/dceKLQ4lGn43VdF/A6/L+vdrDtSMRWjiOYutgLvr9vbxgNWB2w/jvFgELAA=="
+        "sig": "iNM+6Q70bujp9yDO0SUDJeL2nVwolzrMk5DinPDrkMzTRyJEtKs6cqeDXrY9Lq9L0Z5U620lOs7yRFzSeyvsBw=="
       },
       {
         "id": "youtube",
-        "version": "1.0.0",
-        "file": "youtube-1.0.0.nvl",
-        "size": 606433,
-        "sha256": "c7dbe60fe1b078f796ce5c95e1cb26838909d9cdca32f0711a906fd4c2542095",
+        "version": "1.0.1",
+        "file": "youtube-1.0.1.nvl",
+        "size": 702689,
+        "sha256": "fb7cf0f089961fbf65b0a3e158ec96c19c6a2874166777279d30e9f9f72d2b7d",
         "manifest": {
           "category": "media",
           "code": {
             "file": "youtube.dll",
-            "sha256": "5b2974053f31af8425f87c9799392fd68b788855a0ac0174e82c0261e3bfd8af"
+            "sha256": "f67451d39fc78d7f7a4be70ab376a1b4fed1c9dd9b935fa2db3fa2ee588a01f3"
           },
           "color": "#93e4c8",
           "date": "2026-12-01",
@@ -643,12 +643,12 @@
             "video"
           ],
           "trust": "amertech",
-          "version": "1.0.0"
+          "version": "1.0.1"
         },
-        "sig": "+gAlL4SpbMg3jfYLmErSyPCbHz69AHQ1aZ0ldGtrbyw62Yl3pDaMevDKtVY2UK9WYJ6tyRKUYy3mrkZsX9wBDA=="
+        "sig": "e3Wx4Oi6ZisOOojUXsSzsan9+EfoiA4cQbV3yk6JaWqg4K/hPKa/eY5KmorgzseE4veTcqWJ4Y7eddLFlXRrDQ=="
       }
     ],
     "revoked": []
   },
-  "sig": "QZA0vyPEliVrKi7Ni5ehzPZ2n6qIptgQeYmXcK6tBkZT+A4zEP8badmG7w/2h2w68p5Qy5vJKffiWtKa3iXcBA=="
+  "sig": "fTbYlOPJw9nwLCJysYTAtZZ0tNwyHMvgSOlLINUic7RC+ybtCGYsCwZCBHZyLpfToCqxtsWFRVH9TcmIST/xAQ=="
 }
