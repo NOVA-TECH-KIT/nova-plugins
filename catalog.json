@@ -415,34 +415,34 @@
       },
       {
         "id": "widgets",
-        "version": "1.0.2",
-        "file": "widgets-1.0.2.nvl",
-        "size": 510944,
-        "sha256": "d85d79c302127c1bd683cc174f473c75a7c6af3be903ee432d558271d6320b65",
+        "version": "1.1.0",
+        "file": "widgets-1.1.0.nvl",
+        "size": 636369,
+        "sha256": "7bc43a71fad1511649a692d823ea69afaf38199d722a3f2911659a717367507a",
         "manifest": {
           "category": "tools",
           "code": {
             "file": "widgets.dll",
-            "sha256": "b27eaa84a9a6de5e62ff21185607f4f8327a78001283e7f58fee2702b980c2f6"
+            "sha256": "c2a6b00b5a1b37047563a0132da9482d2e0c756ed77f75a129087b6fed075268"
           },
           "color": "#93e4c8",
-          "date": "2026-12-01",
-          "description": "Cards on the desktop: a clock, this PC, and the widgets of your other plugins (Tasks, Timer, Pomodoro, the next prayer), each its own colour",
-          "descriptionAr": "بطاقات على سطح المكتب: ساعة، وهذا الجهاز، وويدجات إضافاتك الأخرى (المهام، المؤقت، بومودورو، الصلاة القادمة)، لكل منها لونه",
+          "date": "2026-12-03",
+          "description": "Cards on the desktop: a clock, this PC, the Hijri date, the day, the month, the moon, the five prayers, the sun's path, a tasbih, water and the PC's pulse, and the widgets of your other plugins, each its own colour",
+          "descriptionAr": "بطاقات على سطح المكتب: ساعة، وهذا الجهاز، والتاريخ الهجري، واليوم، والشهر، والقمر، والصلوات الخمس، ومسار الشمس، وسبحة، والماء، ونبض الجهاز، وويدجات إضافاتك الأخرى، لكل منها لونه",
           "developer": {
             "name": "AmerTech"
           },
           "features": [
-            "Cards under your windows, dragged anywhere, snapped together",
+            "Cards under your windows, dragged anywhere, a safe gap between them",
             "Each its own size, accent, background and transparency",
-            "The Tasks, Timer and Pomodoro plugins' widgets work with them",
-            "A clock with the Hijri date, and this PC"
+            "The old Nova's widgets: Hijri date, day, month, moon, prayers, sun's path, tasbih, water, PC pulse",
+            "The Tasks, Timer and Pomodoro plugins' widgets work with them"
           ],
           "featuresAr": [
-            "بطاقات تحت نوافذك، تُسحب لأي مكان وتلتصق ببعضها",
+            "بطاقات تحت نوافذك، تُسحب لأي مكان، وبينها مسافة أمان",
             "لكل منها حجمه ولونه وخلفيته وشفافيتها",
-            "ويدجات المهام والمؤقت وبومودورو تعمل معها",
-            "ساعة بالتاريخ الهجري، وهذا الجهاز"
+            "ويدجات Nova القديمة: التاريخ الهجري، واليوم، والشهر، والقمر، والصلوات، ومسار الشمس، والسبحة، والماء، ونبض الجهاز",
+            "ويدجات المهام والمؤقت وبومودورو تعمل معها"
           ],
           "files": [
             {
@@ -487,10 +487,13 @@
           "tags": [
             "widgets",
             "desktop",
-            "clock"
+            "clock",
+            "hijri",
+            "prayer",
+            "tasbih"
           ],
           "trust": "amertech",
-          "version": "1.0.2",
+          "version": "1.1.0",
           "widgets": [
             {
               "id": "clock",
@@ -540,10 +543,121 @@
               "sizes": [
                 "wide"
               ]
+            },
+            {
+              "id": "hijri",
+              "name": "Hijri date",
+              "nameAr": "التاريخ الهجري",
+              "sizes": [
+                "small"
+              ]
+            },
+            {
+              "id": "day",
+              "name": "Day name",
+              "nameAr": "اسم اليوم",
+              "sizes": [
+                "small"
+              ]
+            },
+            {
+              "id": "dates",
+              "name": "Day and dates",
+              "nameAr": "اليوم والتاريخان",
+              "sizes": [
+                "wide"
+              ]
+            },
+            {
+              "id": "month",
+              "name": "Month",
+              "nameAr": "الشهر",
+              "sizes": [
+                "small"
+              ]
+            },
+            {
+              "id": "moon",
+              "name": "Moon",
+              "nameAr": "القمر",
+              "sizes": [
+                "small"
+              ]
+            },
+            {
+              "id": "prayers",
+              "name": "Five prayers",
+              "nameAr": "الصلوات الخمس",
+              "sizes": [
+                "wide"
+              ]
+            },
+            {
+              "id": "sun",
+              "name": "Sun's path",
+              "nameAr": "مسار الشمس",
+              "sizes": [
+                "wide"
+              ]
+            },
+            {
+              "id": "tasbih",
+              "name": "Tasbih",
+              "nameAr": "السبحة",
+              "sizes": [
+                "small"
+              ]
+            },
+            {
+              "id": "water",
+              "name": "Water",
+              "nameAr": "الماء",
+              "options": [
+                {
+                  "choices": [
+                    {
+                      "id": "6",
+                      "label": "6",
+                      "labelAr": "٦"
+                    },
+                    {
+                      "id": "8",
+                      "label": "8",
+                      "labelAr": "٨"
+                    },
+                    {
+                      "id": "10",
+                      "label": "10",
+                      "labelAr": "١٠"
+                    },
+                    {
+                      "id": "12",
+                      "label": "12",
+                      "labelAr": "١٢"
+                    }
+                  ],
+                  "default": "8",
+                  "id": "goal",
+                  "kind": "choice",
+                  "label": "Glasses a day",
+                  "labelAr": "الأكواب في اليوم"
+                }
+              ],
+              "sizes": [
+                "small"
+              ]
+            },
+            {
+              "id": "pulse",
+              "name": "PC pulse",
+              "nameAr": "نبض الجهاز",
+              "sizes": [
+                "wide"
+              ]
             }
           ]
         },
-        "sig": "iNM+6Q70bujp9yDO0SUDJeL2nVwolzrMk5DinPDrkMzTRyJEtKs6cqeDXrY9Lq9L0Z5U620lOs7yRFzSeyvsBw=="
+        "sig": "o7uUeXfOpQc+8EdiTFSax0eFzfgQ1GT7yInUPr8jGeeUEZBFQpwF6esC/XWM17Wf5IGXJtrFhGz5ZWxO8UcAAw=="
       },
       {
         "id": "youtube",
@@ -669,5 +783,5 @@
       "notesAr": "ألصق Nova بأعلى الشاشة بسحبها إلى الأعلى، واختر تبويبات الجزيرة من الإعدادات › التبويبات، وويدجات جديدة لسطح المكتب، وتُحدَّث كل الإضافات مع Nova."
     }
   },
-  "sig": "Zeua3Wt1XTZTX8iuVSQ+BnjpJLrMe4EtysxmDkNbJcpDb6x4AMEjqFnUWc72q1KCcMgvRMAVex9HOVFWaMTjCw=="
+  "sig": "8ULREx68WXqAJj2QHKRP9LWMla/HhEckS4e4O7hhJn8YHk3YcjqUb9yNAlbxR/h9DssJw0Gvo+wxClW7mSzZBw=="
 }
