@@ -650,24 +650,24 @@
     ],
     "revoked": [],
     "app": {
-      "version": "1.10.0",
+      "version": "1.11.0",
       "files": [
         {
           "name": "nova.exe",
-          "file": "app/1.10.0/nova.exe",
-          "size": 2282496,
-          "sha256": "f81352671bf9214761a751da5c500f2c87a8efbe418aca602ddb6f885906aade"
+          "file": "app/1.11.0/nova.exe",
+          "size": 2330624,
+          "sha256": "0a431c5f16b68da62547b665dddd6d61c7b31232f953b5759c8a62b242d6a96c"
         },
         {
           "name": "nova-plugin-host.exe",
-          "file": "app/1.10.0/nova-plugin-host.exe",
+          "file": "app/1.11.0/nova-plugin-host.exe",
           "size": 294400,
-          "sha256": "0adeb055e2861b76457cb98f1f4802705915556831b3470be6bb4a3a4dee29c7"
+          "sha256": "fe6fd2464714ace1ae6ada57910b575d50668a860ac4025679c22c6851b40a9f"
         }
       ],
-      "notes": "14 themes for the island, move Nova anywhere (Right-click › Reset location brings it back), every browser supported, and a choice to show Nova in full screen.",
-      "notesAr": "14 مظهرًا للجزيرة، وتحريك Nova إلى أي مكان (النقر بزر الفأرة الأيمن › إرجاع الجزيرة لمكانها يعيدها)، ودعم جميع المتصفحات، وخيار لإظهار Nova في وضع ملء الشاشة."
+      "notes": "Stick Nova to the top by dragging it up, choose the island's tabs in Settings › Tabs, new desktop widgets, and every plugin updated with Nova.",
+      "notesAr": "ألصق Nova بأعلى الشاشة بسحبها إلى الأعلى، واختر تبويبات الجزيرة من الإعدادات › التبويبات، وويدجات جديدة لسطح المكتب، وتُحدَّث كل الإضافات مع Nova."
     }
   },
-  "sig": "5C0+SKoba3qqw+EvK81hhsZIrS0b8tdYhBZyUMkKNMj9rsBnqGD92Jgh0o0Hh82dYztYrP9TtWgW/6JjAROjDg=="
+  "sig": "Zeua3Wt1XTZTX8iuVSQ+BnjpJLrMe4EtysxmDkNbJcpDb6x4AMEjqFnUWc72q1KCcMgvRMAVex9HOVFWaMTjCw=="
 }
