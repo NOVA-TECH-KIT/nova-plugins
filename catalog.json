@@ -768,24 +768,24 @@
     ],
     "revoked": [],
     "app": {
-      "version": "1.11.0",
+      "version": "1.12.2",
       "files": [
         {
           "name": "nova.exe",
-          "file": "app/1.11.0/nova.exe",
-          "size": 2330624,
-          "sha256": "0a431c5f16b68da62547b665dddd6d61c7b31232f953b5759c8a62b242d6a96c"
+          "file": "app/1.12.2/nova.exe",
+          "size": 3357184,
+          "sha256": "37ae435b47557498f078dd98cbe5c0a273b4f7aa1d866b1e74c1d07729962265"
         },
         {
           "name": "nova-plugin-host.exe",
-          "file": "app/1.11.0/nova-plugin-host.exe",
-          "size": 294400,
-          "sha256": "fe6fd2464714ace1ae6ada57910b575d50668a860ac4025679c22c6851b40a9f"
+          "file": "app/1.12.2/nova-plugin-host.exe",
+          "size": 294912,
+          "sha256": "c15963183ffeb4d7f2dc560aa95ca059c97e0b0cb35b2d0fdf201992ad5277d7"
         }
       ],
-      "notes": "Stick Nova to the top by dragging it up, choose the island's tabs in Settings › Tabs, new desktop widgets, and every plugin updated with Nova.",
-      "notesAr": "ألصق Nova بأعلى الشاشة بسحبها إلى الأعلى، واختر تبويبات الجزيرة من الإعدادات › التبويبات، وويدجات جديدة لسطح المكتب، وتُحدَّث كل الإضافات مع Nova."
+      "notes": "Nova tells you itself when Windows blocks a plugin, the island stays hidden over full-screen videos when asked, faster YouTube downloads, and updated plugins.",
+      "notesAr": "يخبرك Nova بنفسه إذا منع ويندوز إحدى الإضافات، وتبقى الجزيرة مخفية فوق الفيديو بملء الشاشة عند اختيار ذلك، مع تنزيلات أسرع من يوتيوب وإضافات محدَّثة."
     }
   },
-  "sig": "ajCPVlXhgG9Ob34kqJqWCp2qG27vgnkWXjz9bmpvbq2Bz50Qz4rxr8AMAQE/U67OQzlI3fZ2sNROJdRb+UT8CQ=="
+  "sig": "97h+6jXmqHxzVws4UvxNL1X//nVPcTTSC4/k2ofgUGj+teKm08tsoyHH+lzMO0xjxvHNHiclIvD9qfTyyHJTDw=="
 }
