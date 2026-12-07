@@ -1,19 +1,19 @@
 {
   "catalog": {
     "v": 1,
-    "date": "2026-12-03",
+    "date": "2026-12-07",
     "plugins": [
       {
         "id": "lyrics",
-        "version": "1.0.2",
-        "file": "lyrics-1.0.2.nvl",
-        "size": 532963,
-        "sha256": "ee9e99814d8c790e73240fbef69a756b76505a9d4fdad9fa91004cb2de75af92",
+        "version": "1.0.3",
+        "file": "lyrics-1.0.3.nvl",
+        "size": 535011,
+        "sha256": "8e13083e053186d3b90623132465a582287c409a67d56ec9770058c4c91dea4a",
         "manifest": {
           "category": "media",
           "code": {
             "file": "lyrics.dll",
-            "sha256": "a979e68ad380751f777a39bcb0e8dcb27ac55abf83a3856049cba1c48252907a"
+            "sha256": "12e1ed746af25ff53d45899c2eb79b179995e18e25f862f5fd3e4810f39b96ce"
           },
           "color": "#93e4c8",
           "date": "2026-11-30",
@@ -92,24 +92,24 @@
             "words"
           ],
           "trust": "amertech",
-          "version": "1.0.2"
+          "version": "1.0.3"
         },
-        "sig": "IHtJgVx7OZr4fUjXokOXnfBi3uAu0uyHe4ZvnZedCQS7ryifWqZdsxKaax2Poy8Adw5K+wnEPtopwT7FKl1kBg=="
+        "sig": "hWFZvDsohBrnO/iW6qWOJc52Z2RD2cgxQnWhqEpassLsbnXbZMvDF3NmgblSl0q+DMcfNa69NA3UagLoX9wLAA=="
       },
       {
         "id": "makkah",
-        "version": "1.1.2",
-        "file": "makkah-1.1.2.nvl",
-        "size": 626694,
-        "sha256": "0d96c6d01f5694458f7f3b9458d36e9dae2208541ca0b9cee12176f1150d450e",
+        "version": "1.3.2",
+        "file": "makkah-1.3.2.nvl",
+        "size": 2684064,
+        "sha256": "107a081cbf5162b9ace9d71bd3d775b4d404d79840c7a1823cfa1de4692fbaa3",
         "manifest": {
           "category": "islamic",
           "code": {
             "file": "makkah.dll",
-            "sha256": "2a24a29e43b76bec2198c9f36702feb17ea35e58934f8da619078010cd2b96e6"
+            "sha256": "47c475ac936ee57d8edba53694474bb006817ea5a661c672e44bb659c6dcd81f"
           },
           "color": "#93e4c8",
-          "date": "2026-12-01",
+          "date": "2026-12-07",
           "description": "Prayer times, Quran Radio and the verse and dhikr reminders on the island",
           "descriptionAr": "مواقيت الصلاة وإذاعة القرآن وتذكير الآيات على الجزيرة",
           "developer": {
@@ -117,17 +117,19 @@
           },
           "features": [
             "Prayer times worked out on this PC, with a reminder before each",
+            "The adhan at each prayer's time: Nova's, or a file of yours (one for Fajr)",
+            "Pick your city by hand, Hanafi Asr, each prayer a few minutes earlier or later",
             "Quran Radio: 178 stations and each reciter's surahs",
-            "Search a surah by name, alone or with a reciter",
-            "A surah goes on from where it stopped; ±30 s",
+            "Search a surah by name, alone or with a reciter; it goes on from where it stopped",
             "A verse, dhikr or du'a on the island every few minutes",
             "The next prayer as a widget on the desktop"
           ],
           "featuresAr": [
             "مواقيت الصلاة محسوبة على جهازك، مع تذكير قبل كل صلاة",
+            "الأذان عند دخول وقت كل صلاة: أذان Nova أو ملف من جهازك (وملف خاص للفجر)",
+            "اختر مدينتك يدويًا، والعصر على المذهب الحنفي، وقدّم أو أخّر أي صلاة بالدقائق",
             "إذاعة القرآن: 178 محطة وسور كل قارئ",
-            "ابحث عن سورة باسمها، وحدها أو مع قارئ",
-            "السورة تكمل من حيث توقفت؛ ±30 ثانية",
+            "ابحث عن سورة باسمها وحدها أو مع قارئ، وتكمل من حيث توقفت",
             "آية أو ذكر أو دعاء على الجزيرة كل بضع دقائق",
             "الصلاة القادمة كويدجت على سطح المكتب"
           ],
@@ -140,21 +142,23 @@
             {
               "hosts": [
                 "ipwho.is",
+                "nominatim.openstreetmap.org",
+                "api.open-meteo.com",
                 "Quran radio servers"
               ],
               "kind": "internet",
-              "why": "your city for the prayer times; the radio",
-              "whyAr": "مدينتك لمواقيت الصلاة؛ والإذاعة"
+              "why": "your city for the prayer times (found by your IP, or searched by name); the radio",
+              "whyAr": "مدينتك لمواقيت الصلاة (من عنوان IP أو بالبحث باسمها)؛ والإذاعة"
             },
             {
               "kind": "audio",
-              "why": "to play the radio",
-              "whyAr": "لتشغيل الإذاعة"
+              "why": "to play the radio and the adhan",
+              "whyAr": "لتشغيل الإذاعة والأذان"
             },
             {
               "kind": "files",
-              "why": "your settings and stars",
-              "whyAr": "إعداداتك والمفضلة"
+              "why": "your settings, stars and your own adhan file (Nova copies the one you pick)",
+              "whyAr": "إعداداتك والمفضلة وملف الأذان الذي تختاره (ينسخه Nova)"
             }
           ],
           "tab": {
@@ -167,7 +171,7 @@
             "radio"
           ],
           "trust": "amertech",
-          "version": "1.1.2",
+          "version": "1.3.2",
           "widgets": [
             {
               "id": "prayer",
@@ -179,19 +183,19 @@
             }
           ]
         },
-        "sig": "Wf9CGQjk6R3Z432F/opG4S+4DfvuVhzTpxy54850KGaTfSePLabkUlDZf6X360V3tDs3LIQ1UeX4kUqhb9rGDA=="
+        "sig": "FTnWrYRp04eXZf3fZi4JtwN/NXQ95EKUNn6t0xmzSVkAK3mEnHPnAg/euFVI9zzXK1p1s2Jfb9d39nCq1bs+Dw=="
       },
       {
         "id": "pomodoro",
-        "version": "1.1.1",
-        "file": "pomodoro-1.1.1.nvl",
-        "size": 335802,
-        "sha256": "fca2d343ecfc86405dbe210f0400f8f32fb9d7b112d7856a88299cf35e2e934e",
+        "version": "1.2.1",
+        "file": "pomodoro-1.2.1.nvl",
+        "size": 363450,
+        "sha256": "20c50242359b844074694e8e0e1c2c4e964b2846391aae7e668a221f91a4cb2d",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "pomodoro.dll",
-            "sha256": "3ccd336c474955ad96f3c87f1ac0847ebbb0c6ac27ea61c742f51947ea1a183a"
+            "sha256": "9aabcdc58521a7b8762b7c9b5f871de726b39dbe6b8170f9b7fdd029a57ce8b9"
           },
           "color": "#fb923c",
           "date": "2026-12-01",
@@ -232,7 +236,7 @@
             "focus"
           ],
           "trust": "amertech",
-          "version": "1.1.1",
+          "version": "1.2.1",
           "widgets": [
             {
               "id": "focus",
@@ -244,19 +248,19 @@
             }
           ]
         },
-        "sig": "0a2Rxwj7uFcz+bDj7S4BHsERWgBnaIZ0pa6cNX+jl2NiIcPeH8ekGq4qWcvsvcOBknluMizCz4rl5bpB8NGIDw=="
+        "sig": "jhEcbU2zRmEbQX41BHFq+MosQ2URqeEwH2kwyNMgc27qeXgd6BT8qUcmEgaPK170CJzpNTUvqsKCvT5u4uBJBg=="
       },
       {
         "id": "tasks",
-        "version": "1.1.1",
-        "file": "tasks-1.1.1.nvl",
-        "size": 355184,
-        "sha256": "8ad074f59ccd038291f9544d867fb862c2604ecb123583b9a4643ca9d1fc04d9",
+        "version": "1.3.0",
+        "file": "tasks-1.3.0.nvl",
+        "size": 363888,
+        "sha256": "b7069e30fa9d87d633e2d176a96f2a1c79ae7537525f75a0d4b5dcf9d150380f",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "tasks.dll",
-            "sha256": "435579b8a085090d1148f2f4e6f40e640b109c4f9bdcea4e25cf15c76a2236a1"
+            "sha256": "aad5b7a5f33f7e24f221931f7dea6df04a76a1309f1c607f01d25ccdbbd5acb0"
           },
           "color": "#78aaff",
           "date": "2026-12-01",
@@ -298,7 +302,7 @@
             "reminders"
           ],
           "trust": "amertech",
-          "version": "1.1.1",
+          "version": "1.3.0",
           "widgets": [
             {
               "id": "today",
@@ -351,19 +355,19 @@
             }
           ]
         },
-        "sig": "FLn4Gh2y7lHSHPN725KdfpYIhaaIY8JTr1OmNg4YmSUrL/oPITQA5ngX4UvKEOY5xxgoeXSbqN+77MV0cxcjBQ=="
+        "sig": "GYTPFM/TAIcP6zAvqPEDIuVJa8ToM52RI0afIFRi/in1YXFZSIjS593MnWY+b9jZ+SVAnHljgW16NGhBv++yAg=="
       },
       {
         "id": "timer",
-        "version": "1.1.1",
-        "file": "timer-1.1.1.nvl",
-        "size": 334008,
-        "sha256": "eb1a10e2ed5326c827b8a7c9e659319094cee7aa6202c7804f6a19b28bab7b1b",
+        "version": "1.2.1",
+        "file": "timer-1.2.1.nvl",
+        "size": 337080,
+        "sha256": "b89ed2e9b857159be70e038eccc01321bc7a3f79fdac09ad2979e1c23bfad16b",
         "manifest": {
           "category": "tools",
           "code": {
             "file": "timer.dll",
-            "sha256": "47f7c4ccd3f8af3697288e4e2ae55cb98be5c397492c54065d66c10d866581c3"
+            "sha256": "db042b9c44425cafe402a588eb70621d818ce34c2032343e3c18602d233cb9cf"
           },
           "color": "#a5b4fc",
           "date": "2026-12-01",
@@ -398,7 +402,7 @@
             "timer"
           ],
           "trust": "amertech",
-          "version": "1.1.1",
+          "version": "1.2.1",
           "widgets": [
             {
               "accent": 2,
@@ -411,7 +415,7 @@
             }
           ]
         },
-        "sig": "dlQM2lnM4H6TkTscc9kCRSgmyQZ1BIq/0ZxkjFcZarfTON/z4vV7rJ5HuNduBiZj1m1Y1Y8bGzGImgql/EnACg=="
+        "sig": "b7YJwg+0JFW8oMmUHkiE4gPwqcbJ8RjN1PKrI6NnQN48QOAQ2Zsm1BBs0g460vQJyNsb93le+F/PDk3nxewaBQ=="
       },
       {
         "id": "widgets",
@@ -661,15 +665,15 @@
       },
       {
         "id": "youtube",
-        "version": "1.0.1",
-        "file": "youtube-1.0.1.nvl",
-        "size": 702689,
-        "sha256": "fb7cf0f089961fbf65b0a3e158ec96c19c6a2874166777279d30e9f9f72d2b7d",
+        "version": "1.2.0",
+        "file": "youtube-1.2.0.nvl",
+        "size": 725729,
+        "sha256": "9ea351afcac6448294b321b6acb0a554f660ba5efc2059eab71cc628d4641daf",
         "manifest": {
           "category": "media",
           "code": {
             "file": "youtube.dll",
-            "sha256": "f67451d39fc78d7f7a4be70ab376a1b4fed1c9dd9b935fa2db3fa2ee588a01f3"
+            "sha256": "efc67498393a4d6170c0d97176c281176fd96cd302208697915b55031f36903c"
           },
           "color": "#93e4c8",
           "date": "2026-12-01",
@@ -757,9 +761,9 @@
             "video"
           ],
           "trust": "amertech",
-          "version": "1.0.1"
+          "version": "1.2.0"
         },
-        "sig": "e3Wx4Oi6ZisOOojUXsSzsan9+EfoiA4cQbV3yk6JaWqg4K/hPKa/eY5KmorgzseE4veTcqWJ4Y7eddLFlXRrDQ=="
+        "sig": "rrvyhEcpoPvDY38eDGaVHg6lsy+HMk+aAlmRLYIbb1cv8yXikw2GsTHFZnzHNIvR1txh2fF0ivwFQm1NvrajCg=="
       }
     ],
     "revoked": [],
@@ -783,5 +787,5 @@
       "notesAr": "ألصق Nova بأعلى الشاشة بسحبها إلى الأعلى، واختر تبويبات الجزيرة من الإعدادات › التبويبات، وويدجات جديدة لسطح المكتب، وتُحدَّث كل الإضافات مع Nova."
     }
   },
-  "sig": "8ULREx68WXqAJj2QHKRP9LWMla/HhEckS4e4O7hhJn8YHk3YcjqUb9yNAlbxR/h9DssJw0Gvo+wxClW7mSzZBw=="
+  "sig": "ajCPVlXhgG9Ob34kqJqWCp2qG27vgnkWXjz9bmpvbq2Bz50Qz4rxr8AMAQE/U67OQzlI3fZ2sNROJdRb+UT8CQ=="
 }
