@@ -1,7 +1,7 @@
 {
   "catalog": {
     "v": 1,
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "plugins": [
       {
         "id": "lyrics",
@@ -665,18 +665,18 @@
       },
       {
         "id": "youtube",
-        "version": "1.2.0",
-        "file": "youtube-1.2.0.nvl",
-        "size": 725729,
-        "sha256": "9ea351afcac6448294b321b6acb0a554f660ba5efc2059eab71cc628d4641daf",
+        "version": "1.2.1",
+        "file": "youtube-1.2.1.nvl",
+        "size": 726753,
+        "sha256": "686bf9a2601d1f7f344d4244b44168f1f1819b51e8095dd5df4c2848ebc8ef44",
         "manifest": {
           "category": "media",
           "code": {
             "file": "youtube.dll",
-            "sha256": "efc67498393a4d6170c0d97176c281176fd96cd302208697915b55031f36903c"
+            "sha256": "a76cf7d8fe752af246f1fa1f5c793d4c7ff3e52413dd91bae92bc6d7cef44de9"
           },
           "color": "#93e4c8",
-          "date": "2026-12-01",
+          "date": "2026-12-08",
           "description": "Save the YouTube video playing: a quality, its sound only, or its subtitles",
           "descriptionAr": "احفظ فيديو يوتيوب الذي يعمل: بجودة تختارها، أو صوته فقط، أو ترجمته",
           "developer": {
@@ -761,9 +761,9 @@
             "video"
           ],
           "trust": "amertech",
-          "version": "1.2.0"
+          "version": "1.2.1"
         },
-        "sig": "rrvyhEcpoPvDY38eDGaVHg6lsy+HMk+aAlmRLYIbb1cv8yXikw2GsTHFZnzHNIvR1txh2fF0ivwFQm1NvrajCg=="
+        "sig": "0XBtWqnHACv/Mco/Zak3iA6LfYnjYzFxseKuxBs5pkHYQPD4zAyAIpC7kL3Wep+TvY5e8NQEUTJpc3HOXDanBw=="
       }
     ],
     "revoked": [],
@@ -787,5 +787,5 @@
       "notesAr": "تصل إضافاتك الآن دائمًا إلى أحدث إصداراتها بعد تحديث Nova، حتى لو أُغلق Nova في منتصف التحديث."
     }
   },
-  "sig": "Ol4j8hcI+llmIoerAqas0rWhXzEhclvhRYh8836NgIVMlBcAMKy+tve5ulf/NUhaiCcmA20DRBAIP0txdumWCw=="
+  "sig": "1h7CiB3u+qDoQ7jltwcb88gf4Lw/j17i0cdMHUev2o9TYS2co9JuOtu9OWdL365wkor/cEQbopnb5K9AdbBBCA=="
 }
