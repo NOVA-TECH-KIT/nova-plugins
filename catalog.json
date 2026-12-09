@@ -187,15 +187,15 @@
       },
       {
         "id": "pomodoro",
-        "version": "1.2.1",
-        "file": "pomodoro-1.2.1.nvl",
-        "size": 363450,
-        "sha256": "20c50242359b844074694e8e0e1c2c4e964b2846391aae7e668a221f91a4cb2d",
+        "version": "1.3.0",
+        "file": "pomodoro-1.3.0.nvl",
+        "size": 364474,
+        "sha256": "ae8b81ed4c740e10cf2fd5fff0fb500a1988d2d80924c9cb2e4a1c5becb45610",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "pomodoro.dll",
-            "sha256": "9aabcdc58521a7b8762b7c9b5f871de726b39dbe6b8170f9b7fdd029a57ce8b9"
+            "sha256": "7ff60318730e15ace8ded1781dd0b0d47310c46d8f540f1eefb603d548e33fff"
           },
           "color": "#fb923c",
           "date": "2026-12-01",
@@ -236,7 +236,7 @@
             "focus"
           ],
           "trust": "amertech",
-          "version": "1.2.1",
+          "version": "1.3.0",
           "widgets": [
             {
               "id": "focus",
@@ -248,7 +248,7 @@
             }
           ]
         },
-        "sig": "jhEcbU2zRmEbQX41BHFq+MosQ2URqeEwH2kwyNMgc27qeXgd6BT8qUcmEgaPK170CJzpNTUvqsKCvT5u4uBJBg=="
+        "sig": "Y9QP7C9O7dtoCleQrSzk+19wtdXrldSWtzFpSnvWBRN0rvYR1LREYBFBHLQXqcHUjAwnKO7958llRi7AZ39QDw=="
       },
       {
         "id": "tasks",
@@ -359,15 +359,15 @@
       },
       {
         "id": "timer",
-        "version": "1.2.1",
-        "file": "timer-1.2.1.nvl",
-        "size": 337080,
-        "sha256": "b89ed2e9b857159be70e038eccc01321bc7a3f79fdac09ad2979e1c23bfad16b",
+        "version": "1.3.0",
+        "file": "timer-1.3.0.nvl",
+        "size": 338104,
+        "sha256": "e76330480ffabcd637c9331d0a5260123079e9cea2cd3b8f2eaadb4c5fd24213",
         "manifest": {
           "category": "tools",
           "code": {
             "file": "timer.dll",
-            "sha256": "db042b9c44425cafe402a588eb70621d818ce34c2032343e3c18602d233cb9cf"
+            "sha256": "2c643dc42fbaf01f2ee0613d83af643778708452404864c725c5872948d50162"
           },
           "color": "#a5b4fc",
           "date": "2026-12-01",
@@ -402,7 +402,7 @@
             "timer"
           ],
           "trust": "amertech",
-          "version": "1.2.1",
+          "version": "1.3.0",
           "widgets": [
             {
               "accent": 2,
@@ -415,7 +415,7 @@
             }
           ]
         },
-        "sig": "b7YJwg+0JFW8oMmUHkiE4gPwqcbJ8RjN1PKrI6NnQN48QOAQ2Zsm1BBs0g460vQJyNsb93le+F/PDk3nxewaBQ=="
+        "sig": "KhbEVQX01GoEJM6fepfZ95y0i8840bmam/kaTaaSm4daDm/a9tnIJ46Kr46C6UeJjSkkVSdK72LgA/vjjGS6DQ=="
       },
       {
         "id": "widgets",
@@ -665,15 +665,15 @@
       },
       {
         "id": "youtube",
-        "version": "1.2.2",
-        "file": "youtube-1.2.2.nvl",
-        "size": 754913,
-        "sha256": "0a4588171c4f2f0d9284b462c47134695509662325cc6a3d3e8cd0557d739658",
+        "version": "1.2.3",
+        "file": "youtube-1.2.3.nvl",
+        "size": 759009,
+        "sha256": "af819ba87e32a1e60761700c12dc06f3a6c01acc5b90cd04c8f2c28488464b62",
         "manifest": {
           "category": "media",
           "code": {
             "file": "youtube.dll",
-            "sha256": "dbfdb6a5f4069ee3414b9cd1df2a244bf058c7618793e930a4bb059334095d30"
+            "sha256": "ad1b5d6d5e689ce53999242fd03410e68bfb61301dad427ad0ec9e0ffc2691ad"
           },
           "color": "#93e4c8",
           "date": "2026-12-09",
@@ -761,31 +761,31 @@
             "video"
           ],
           "trust": "amertech",
-          "version": "1.2.2"
+          "version": "1.2.3"
         },
-        "sig": "n46HdbYDFhWTQGTtgpkJTWaEVERZSjunb3QlpHo+ja7fgGpGDkMFPrPhof9nxDEcxBCclrxCX2l4nrSX7n1QAA=="
+        "sig": "SHa4zF5EI2WS6HCgOkEzYuYqi0jKwhBa7Btra33vWToYIFCK1qb8swkpCgzchYFcifuX3IeDjWRFqNECTT1+Cw=="
       }
     ],
     "revoked": [],
     "app": {
-      "version": "1.12.4",
+      "version": "1.12.5",
       "files": [
         {
           "name": "nova.exe",
-          "file": "app/1.12.4/nova.exe",
-          "size": 3375616,
-          "sha256": "d8eb5380860f45445c6f1b8c58e98fab700d807c68b5d9633ad8c0fe6b0c9387"
+          "file": "app/1.12.5/nova.exe",
+          "size": 3423744,
+          "sha256": "26887bfeeb9ac73200e4c1455232078ff46236d0eda85c9d3059fa866dddf9c1"
         },
         {
           "name": "nova-plugin-host.exe",
-          "file": "app/1.12.4/nova-plugin-host.exe",
+          "file": "app/1.12.5/nova-plugin-host.exe",
           "size": 294912,
-          "sha256": "c15963183ffeb4d7f2dc560aa95ca059c97e0b0cb35b2d0fdf201992ad5277d7"
+          "sha256": "f6443234c47f9e97471f1f9a530caa2bf4cae0a4397b40f3069909948669dbd0"
         }
       ],
-      "notes": "Nova's closed island shows the time, the date and the weather. The thin line can now appear over any app you choose, not only browsers. Plugin messages now appear in Arabic.",
-      "notesAr": "تعرض جزيرة Nova المغلقة الوقت والتاريخ والطقس، ويمكن أن يظهر الخط الرفيع الآن فوق أي تطبيق تختاره وليس المتصفحات فقط، وصارت رسائل الإضافات بالعربية."
+      "notes": "A Bluetooth tab for your devices and their battery, the volume shown on the island, switching tabs with the mouse wheel, five sounds for Pomodoro and Timer, and the thin line kept while the microphone is in use.",
+      "notesAr": "تبويب للبلوتوث يعرض أجهزتك وبطاريتها، وإظهار مستوى الصوت على الجزيرة، والتنقل بين التبويبات بعجلة الفأرة، وخمسة أصوات للبومودورو والمؤقت، وبقاء الخط الرفيع أثناء استخدام الميكروفون."
     }
   },
-  "sig": "xP9cOm6AsYpOulmDWaF9cKETlCRnVZp0WVo1PUHd0dgsK9NCulfeGS27/I3h9ueTA8nvXYK4D3hXqvnegqBhBw=="
+  "sig": "8hWA58TjuMmbMgPc5UmDZchLIF/ksqHjT9Zs4zL034VrTc6eJyXDRnUDkYSfZ9YUiiXyZw5GWV3/DMx+GZyjBw=="
 }
