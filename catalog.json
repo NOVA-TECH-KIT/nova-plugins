@@ -665,18 +665,18 @@
       },
       {
         "id": "youtube",
-        "version": "1.2.1",
-        "file": "youtube-1.2.1.nvl",
-        "size": 726753,
-        "sha256": "686bf9a2601d1f7f344d4244b44168f1f1819b51e8095dd5df4c2848ebc8ef44",
+        "version": "1.2.2",
+        "file": "youtube-1.2.2.nvl",
+        "size": 754913,
+        "sha256": "0a4588171c4f2f0d9284b462c47134695509662325cc6a3d3e8cd0557d739658",
         "manifest": {
           "category": "media",
           "code": {
             "file": "youtube.dll",
-            "sha256": "a76cf7d8fe752af246f1fa1f5c793d4c7ff3e52413dd91bae92bc6d7cef44de9"
+            "sha256": "dbfdb6a5f4069ee3414b9cd1df2a244bf058c7618793e930a4bb059334095d30"
           },
           "color": "#93e4c8",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "description": "Save the YouTube video playing: a quality, its sound only, or its subtitles",
           "descriptionAr": "احفظ فيديو يوتيوب الذي يعمل: بجودة تختارها، أو صوته فقط، أو ترجمته",
           "developer": {
@@ -761,9 +761,9 @@
             "video"
           ],
           "trust": "amertech",
-          "version": "1.2.1"
+          "version": "1.2.2"
         },
-        "sig": "0XBtWqnHACv/Mco/Zak3iA6LfYnjYzFxseKuxBs5pkHYQPD4zAyAIpC7kL3Wep+TvY5e8NQEUTJpc3HOXDanBw=="
+        "sig": "n46HdbYDFhWTQGTtgpkJTWaEVERZSjunb3QlpHo+ja7fgGpGDkMFPrPhof9nxDEcxBCclrxCX2l4nrSX7n1QAA=="
       }
     ],
     "revoked": [],
@@ -787,5 +787,5 @@
       "notesAr": "تعرض جزيرة Nova المغلقة الوقت والتاريخ والطقس، ويمكن أن يظهر الخط الرفيع الآن فوق أي تطبيق تختاره وليس المتصفحات فقط، وصارت رسائل الإضافات بالعربية."
     }
   },
-  "sig": "TpcVtOF8x6bC51+PZBJrdzaTiiyWdPMqPmwkcWFf3v0ZU1nQEfa73l3uKxZYP8tEQqCcFFK9gM2xIxNq6z9cAQ=="
+  "sig": "xP9cOm6AsYpOulmDWaF9cKETlCRnVZp0WVo1PUHd0dgsK9NCulfeGS27/I3h9ueTA8nvXYK4D3hXqvnegqBhBw=="
 }
