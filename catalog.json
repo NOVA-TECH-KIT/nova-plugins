@@ -1,7 +1,7 @@
 {
   "catalog": {
     "v": 1,
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "plugins": [
       {
         "id": "lyrics",
@@ -768,24 +768,24 @@
     ],
     "revoked": [],
     "app": {
-      "version": "1.12.3",
+      "version": "1.12.4",
       "files": [
         {
           "name": "nova.exe",
-          "file": "app/1.12.3/nova.exe",
-          "size": 3357184,
-          "sha256": "6c4737fb93b50dea38327c878a98070df39b4450a98d22fbca1cfd8a4de9baef"
+          "file": "app/1.12.4/nova.exe",
+          "size": 3375616,
+          "sha256": "d8eb5380860f45445c6f1b8c58e98fab700d807c68b5d9633ad8c0fe6b0c9387"
         },
         {
           "name": "nova-plugin-host.exe",
-          "file": "app/1.12.3/nova-plugin-host.exe",
+          "file": "app/1.12.4/nova-plugin-host.exe",
           "size": 294912,
           "sha256": "c15963183ffeb4d7f2dc560aa95ca059c97e0b0cb35b2d0fdf201992ad5277d7"
         }
       ],
-      "notes": "Your plugins now always reach their newest versions after Nova updates, even if Nova was closed in the middle.",
-      "notesAr": "تصل إضافاتك الآن دائمًا إلى أحدث إصداراتها بعد تحديث Nova، حتى لو أُغلق Nova في منتصف التحديث."
+      "notes": "Nova's closed island shows the time, the date and the weather. The thin line can now appear over any app you choose, not only browsers. Plugin messages now appear in Arabic.",
+      "notesAr": "تعرض جزيرة Nova المغلقة الوقت والتاريخ والطقس، ويمكن أن يظهر الخط الرفيع الآن فوق أي تطبيق تختاره وليس المتصفحات فقط، وصارت رسائل الإضافات بالعربية."
     }
   },
-  "sig": "1h7CiB3u+qDoQ7jltwcb88gf4Lw/j17i0cdMHUev2o9TYS2co9JuOtu9OWdL365wkor/cEQbopnb5K9AdbBBCA=="
+  "sig": "TpcVtOF8x6bC51+PZBJrdzaTiiyWdPMqPmwkcWFf3v0ZU1nQEfa73l3uKxZYP8tEQqCcFFK9gM2xIxNq6z9cAQ=="
 }
