@@ -1,7 +1,7 @@
 {
   "catalog": {
     "v": 1,
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "plugins": [
       {
         "id": "lyrics",
@@ -662,130 +662,28 @@
           ]
         },
         "sig": "o7uUeXfOpQc+8EdiTFSax0eFzfgQ1GT7yInUPr8jGeeUEZBFQpwF6esC/XWM17Wf5IGXJtrFhGz5ZWxO8UcAAw=="
-      },
-      {
-        "id": "youtube",
-        "version": "1.2.3",
-        "file": "youtube-1.2.3.nvl",
-        "size": 759009,
-        "sha256": "af819ba87e32a1e60761700c12dc06f3a6c01acc5b90cd04c8f2c28488464b62",
-        "manifest": {
-          "category": "media",
-          "code": {
-            "file": "youtube.dll",
-            "sha256": "ad1b5d6d5e689ce53999242fd03410e68bfb61301dad427ad0ec9e0ffc2691ad"
-          },
-          "color": "#93e4c8",
-          "date": "2026-12-09",
-          "description": "Save the YouTube video playing: a quality, its sound only, or its subtitles",
-          "descriptionAr": "احفظ فيديو يوتيوب الذي يعمل: بجودة تختارها، أو صوته فقط، أو ترجمته",
-          "developer": {
-            "name": "AmerTech"
-          },
-          "features": [
-            "A Download capsule in the Media tab, no tab of its own",
-            "Each quality the video has, with its size",
-            "Audio only as M4A or MP3",
-            "Subtitles as SRT, or the words only as TXT"
-          ],
-          "featuresAr": [
-            "كبسولة تنزيل في تبويب الوسائط، بلا تبويب خاص",
-            "كل جودة للفيديو، مع حجمها",
-            "الصوت فقط بصيغة M4A أو MP3",
-            "الترجمة بصيغة SRT، أو الكلمات فقط بصيغة TXT"
-          ],
-          "files": [
-            {
-              "name": "cover.png",
-              "sha256": "0953d6e9ceba1f7a6a71bdc77bb86f129738e36dd8f1bbfc9dfbad025862b850"
-            },
-            {
-              "name": "shot-1.png",
-              "sha256": "6678d523387f8f31a68507879545f759d247a031466551f5c1dd287d242fa91e"
-            },
-            {
-              "name": "shot-2.png",
-              "sha256": "fcd23578ca8cd8b2858708c4029655dc74674bf20e70b67f45e15a0b0b68c074"
-            },
-            {
-              "name": "shot-3.png",
-              "sha256": "bd6786563a9e515f8f09a26b59816bc1540a624c62ec127417a04260101c80d3"
-            }
-          ],
-          "id": "youtube",
-          "images": {
-            "cover": "cover.png",
-            "shots": [
-              "shot-1.png",
-              "shot-2.png",
-              "shot-3.png"
-            ]
-          },
-          "kind": "code",
-          "memory": "≈ 0.8 MB",
-          "name": "YouTube Download",
-          "permissions": [
-            {
-              "hosts": [
-                "youtube.com",
-                "googlevideo.com",
-                "github.com",
-                "gyan.dev"
-              ],
-              "kind": "internet",
-              "why": "to read the video and bring its tools down",
-              "whyAr": "لقراءة الفيديو وتنزيل أدواته"
-            },
-            {
-              "kind": "media",
-              "why": "to know a browser plays a video",
-              "whyAr": "لمعرفة أن المتصفح يشغّل فيديو"
-            },
-            {
-              "kind": "tools",
-              "why": "yt-dlp, Deno and ffmpeg, from their own sites",
-              "whyAr": "yt-dlp و Deno و ffmpeg، من مواقعها"
-            },
-            {
-              "kind": "downloads",
-              "why": "where it saves",
-              "whyAr": "حيث يحفظ"
-            }
-          ],
-          "tab": {
-            "icon": "M12 3v12M7 10l5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
-          },
-          "tags": [
-            "youtube",
-            "download",
-            "video"
-          ],
-          "trust": "amertech",
-          "version": "1.2.3"
-        },
-        "sig": "SHa4zF5EI2WS6HCgOkEzYuYqi0jKwhBa7Btra33vWToYIFCK1qb8swkpCgzchYFcifuX3IeDjWRFqNECTT1+Cw=="
       }
     ],
     "revoked": [],
     "app": {
-      "version": "1.12.5",
+      "version": "1.12.6",
       "files": [
         {
           "name": "nova.exe",
-          "file": "app/1.12.5/nova.exe",
-          "size": 3423744,
-          "sha256": "26887bfeeb9ac73200e4c1455232078ff46236d0eda85c9d3059fa866dddf9c1"
+          "file": "app/1.12.6/nova.exe",
+          "size": 3438592,
+          "sha256": "79441f552d5cde705fca204f9473ee2881a5b2ac3c626ab05cd1200ca1200c2b"
         },
         {
           "name": "nova-plugin-host.exe",
-          "file": "app/1.12.5/nova-plugin-host.exe",
+          "file": "app/1.12.6/nova-plugin-host.exe",
           "size": 294912,
-          "sha256": "f6443234c47f9e97471f1f9a530caa2bf4cae0a4397b40f3069909948669dbd0"
+          "sha256": "95d298da05d7105f5b4a3651db543d72a136c9ac56f8d69b6dd207e248e853f3"
         }
       ],
-      "notes": "A Bluetooth tab for your devices and their battery, the volume shown on the island, switching tabs with the mouse wheel, five sounds for Pomodoro and Timer, and the thin line kept while the microphone is in use.",
-      "notesAr": "تبويب للبلوتوث يعرض أجهزتك وبطاريتها، وإظهار مستوى الصوت على الجزيرة، والتنقل بين التبويبات بعجلة الفأرة، وخمسة أصوات للبومودورو والمؤقت، وبقاء الخط الرفيع أثناء استخدام الميكروفون."
+      "notes": "Seven Pro themes that move (Sahara, Abyss, Washi, Pulse, Sultan, Ocean and Retro), first in Themes, and the Bluetooth tab now finds your paired devices.",
+      "notesAr": "سبعة ثيمات برو متحركة (الصحراء والأعماق وورق واشي ونبض وسلطان والمحيط وكلاسيكي) في أول الثيمات، وتبويب البلوتوث يعرض أجهزتك المقترنة الآن."
     }
   },
-  "sig": "8hWA58TjuMmbMgPc5UmDZchLIF/ksqHjT9Zs4zL034VrTc6eJyXDRnUDkYSfZ9YUiiXyZw5GWV3/DMx+GZyjBw=="
+  "sig": "d0oOid/FerufdhO/1D5Ez70xhouSA0km8aCY9RLh7OZ9CxUtZrFQBYk/z8xeEkY6QsNJUBwC6uI0E4WIdoeODA=="
 }
