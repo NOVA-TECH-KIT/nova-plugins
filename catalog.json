@@ -1,22 +1,22 @@
 {
   "catalog": {
     "v": 1,
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "plugins": [
       {
         "id": "lyrics",
-        "version": "1.0.3",
-        "file": "lyrics-1.0.3.nvl",
-        "size": 535011,
-        "sha256": "8e13083e053186d3b90623132465a582287c409a67d56ec9770058c4c91dea4a",
+        "version": "1.1.0",
+        "file": "lyrics-1.1.0.nvl",
+        "size": 550026,
+        "sha256": "87c78b285f8f1d4d70ca426cd100be9d3e5dcf15b7433281670f10b59f4ab8c5",
         "manifest": {
           "category": "media",
           "code": {
             "file": "lyrics.dll",
-            "sha256": "12e1ed746af25ff53d45899c2eb79b179995e18e25f862f5fd3e4810f39b96ce"
+            "sha256": "33a51862fe85f0c276b2e01bcdedc42cc197da6acb841389fc5a5214a24e9f33"
           },
           "color": "#93e4c8",
-          "date": "2026-11-30",
+          "date": "2026-12-11",
           "description": "The words of the song playing, line by line, on the island (from LRCLIB)",
           "descriptionAr": "كلمات الأغنية التي تعمل، سطرًا بسطر، على الجزيرة",
           "developer": {
@@ -24,13 +24,15 @@
           },
           "features": [
             "Synced line by line, filled word by word",
-            "Arabic and English, right to left when Arabic",
+            "A small island: two lines, or one; long lines in parts, never cut",
+            "Arabic and English, even in the same line",
             "Takes the song's colours from its album art",
             "Stays through the music; the small island when paused"
           ],
           "featuresAr": [
             "متزامنة سطرًا بسطر، وتتلوّن كلمة كلمة",
-            "عربي وإنجليزي، ومن اليمين لليسار للعربي",
+            "جزيرة صغيرة: سطران أو سطر واحد، والسطر الطويل على أجزاء بلا قصّ",
+            "عربي وإنجليزي، حتى في السطر نفسه",
             "تأخذ ألوان الأغنية من صورة الألبوم",
             "تبقى مع الموسيقى، والجزيرة الصغيرة عند الإيقاف"
           ],
@@ -92,9 +94,9 @@
             "words"
           ],
           "trust": "amertech",
-          "version": "1.0.3"
+          "version": "1.1.0"
         },
-        "sig": "hWFZvDsohBrnO/iW6qWOJc52Z2RD2cgxQnWhqEpassLsbnXbZMvDF3NmgblSl0q+DMcfNa69NA3UagLoX9wLAA=="
+        "sig": "K1bQKcSQdIHQSmFJWczE+ZZH/4w8jqQAuGZf+CB83ySNeF0WNIRuXaMmzoBlIqmxfZVaZSg/+deQVN4ZUk82Bw=="
       },
       {
         "id": "makkah",
@@ -252,15 +254,15 @@
       },
       {
         "id": "tasks",
-        "version": "1.3.0",
-        "file": "tasks-1.3.0.nvl",
-        "size": 363888,
-        "sha256": "b7069e30fa9d87d633e2d176a96f2a1c79ae7537525f75a0d4b5dcf9d150380f",
+        "version": "1.3.1",
+        "file": "tasks-1.3.1.nvl",
+        "size": 376176,
+        "sha256": "65468291cfd845ceff867d2a4caaef7a045c598aa476f458ff22a08a9ef429ca",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "tasks.dll",
-            "sha256": "aad5b7a5f33f7e24f221931f7dea6df04a76a1309f1c607f01d25ccdbbd5acb0"
+            "sha256": "cdf96f3e22a7810904ae0121a730ee955a4f26ba4b69fc7e63f2972c02c3b31d"
           },
           "color": "#78aaff",
           "date": "2026-12-01",
@@ -302,7 +304,7 @@
             "reminders"
           ],
           "trust": "amertech",
-          "version": "1.3.0",
+          "version": "1.3.1",
           "widgets": [
             {
               "id": "today",
@@ -355,35 +357,37 @@
             }
           ]
         },
-        "sig": "GYTPFM/TAIcP6zAvqPEDIuVJa8ToM52RI0afIFRi/in1YXFZSIjS593MnWY+b9jZ+SVAnHljgW16NGhBv++yAg=="
+        "sig": "U+47NQL56q2wgC4wotHAdqPCgtjzGfBfnPFgtTVbpdQMy1msHdmgTOOXJ1HR5DtdYzJrOlUg07V1qZLX2sqcBw=="
       },
       {
         "id": "timer",
-        "version": "1.3.0",
-        "file": "timer-1.3.0.nvl",
-        "size": 338104,
-        "sha256": "e76330480ffabcd637c9331d0a5260123079e9cea2cd3b8f2eaadb4c5fd24213",
+        "version": "1.4.0",
+        "file": "timer-1.4.0.nvl",
+        "size": 361250,
+        "sha256": "af04e9d61b627195d63f0706f93ce8e61d5ba9b4547b1def8d8eb21e84498425",
         "manifest": {
           "category": "tools",
           "code": {
             "file": "timer.dll",
-            "sha256": "2c643dc42fbaf01f2ee0613d83af643778708452404864c725c5872948d50162"
+            "sha256": "d748689cedced08eda3cb7de56932899b92fb98ab6ec54766eae7d46c684cb3c"
           },
           "color": "#a5b4fc",
-          "date": "2026-12-01",
-          "description": "Timers on the island: quick lengths, a few at once, each named; it rings at the end",
-          "descriptionAr": "مؤقت بقرص يعدّ على الجزيرة المغلقة",
+          "date": "2026-12-11",
+          "description": "Timers and a stopwatch on the island: quick lengths, a few at once, each named; it rings at the end",
+          "descriptionAr": "مؤقت وساعة إيقاف يعدّان على الجزيرة المغلقة",
           "developer": {
             "name": "AmerTech"
           },
           "features": [
             "A dial timer, set with a turn",
+            "A stopwatch with laps",
             "It counts on the closed island",
             "A card and a sound at its end",
             "Its widget on the desktop, the same timer"
           ],
           "featuresAr": [
             "مؤقت بقرص، يُضبط بلفّة",
+            "ساعة إيقاف باللفات",
             "يعدّ على الجزيرة المغلقة",
             "بطاقة وصوت عند انتهائه",
             "ويدجت على سطح المكتب، المؤقت نفسه"
@@ -399,10 +403,11 @@
             "label": "Timer"
           },
           "tags": [
-            "timer"
+            "timer",
+            "stopwatch"
           ],
           "trust": "amertech",
-          "version": "1.3.0",
+          "version": "1.4.0",
           "widgets": [
             {
               "accent": 2,
@@ -415,19 +420,19 @@
             }
           ]
         },
-        "sig": "KhbEVQX01GoEJM6fepfZ95y0i8840bmam/kaTaaSm4daDm/a9tnIJ46Kr46C6UeJjSkkVSdK72LgA/vjjGS6DQ=="
+        "sig": "xGVTYm00R/2DK3bS5Z7AZ/caHy2hcsKJ+bHaGGwR1tDzBH0j/DdKCYPNqyYLc1LYHoRE3lBXIq3IOnvXjkUPDA=="
       },
       {
         "id": "widgets",
         "version": "1.1.0",
         "file": "widgets-1.1.0.nvl",
         "size": 636369,
-        "sha256": "7bc43a71fad1511649a692d823ea69afaf38199d722a3f2911659a717367507a",
+        "sha256": "c1ea662486366f862bb28dc308ae316f02f10999db56ba73fc8ece9bdec66786",
         "manifest": {
           "category": "tools",
           "code": {
             "file": "widgets.dll",
-            "sha256": "c2a6b00b5a1b37047563a0132da9482d2e0c756ed77f75a129087b6fed075268"
+            "sha256": "fbb4b52151f62ca2d00544a600e1460b4f99f5ef1fb81a4130b745448f093a38"
           },
           "color": "#93e4c8",
           "date": "2026-12-03",
@@ -661,29 +666,29 @@
             }
           ]
         },
-        "sig": "o7uUeXfOpQc+8EdiTFSax0eFzfgQ1GT7yInUPr8jGeeUEZBFQpwF6esC/XWM17Wf5IGXJtrFhGz5ZWxO8UcAAw=="
+        "sig": "mpRmVE42qYYbuPNjU8ffS2FcS+ukkglBI/3APMjuZ+nfVXOlnla2H+xMQAC+K3m4B0G+DmSCLJuvZ7wr4QtdBA=="
       }
     ],
     "revoked": [],
     "app": {
-      "version": "1.12.6",
+      "version": "1.12.9",
       "files": [
         {
           "name": "nova.exe",
-          "file": "app/1.12.6/nova.exe",
-          "size": 3438592,
-          "sha256": "79441f552d5cde705fca204f9473ee2881a5b2ac3c626ab05cd1200ca1200c2b"
+          "file": "app/1.12.9/nova.exe",
+          "size": 4621312,
+          "sha256": "c1a2a8c2b4195a3b4daab02ccec47a2a93a25e22a89d4b3d6612ae69ca4a9dc1"
         },
         {
           "name": "nova-plugin-host.exe",
-          "file": "app/1.12.6/nova-plugin-host.exe",
+          "file": "app/1.12.9/nova-plugin-host.exe",
           "size": 294912,
-          "sha256": "95d298da05d7105f5b4a3651db543d72a136c9ac56f8d69b6dd207e248e853f3"
+          "sha256": "5badb2e5070409aeb223ab5e56b0398f8beef2b02db07ef55f84c7fc690be246"
         }
       ],
-      "notes": "Seven Pro themes that move (Sahara, Abyss, Washi, Pulse, Sultan, Ocean and Retro), first in Themes, and the Bluetooth tab now finds your paired devices.",
-      "notesAr": "سبعة ثيمات برو متحركة (الصحراء والأعماق وورق واشي ونبض وسلطان والمحيط وكلاسيكي) في أول الثيمات، وتبويب البلوتوث يعرض أجهزتك المقترنة الآن."
+      "notes": "Nova Pro is here, with a 72-hour launch offer. Liquid Glass, Gaming mode, Taskbar view, One-click mode and the Bluetooth tab are Pro. Timer adds a stopwatch, and Lyrics gets a smaller island.",
+      "notesAr": "وصل Nova Pro، ومعه عرض إطلاق لمدة 72 ساعة. الزجاج السائل ووضع الألعاب وعرض شريط المهام والفتح بنقرة وتبويب البلوتوث من مزايا Pro. وأضيفت ساعة إيقاف إلى المؤقت، وصارت جزيرة الكلمات أصغر."
     }
   },
-  "sig": "d0oOid/FerufdhO/1D5Ez70xhouSA0km8aCY9RLh7OZ9CxUtZrFQBYk/z8xeEkY6QsNJUBwC6uI0E4WIdoeODA=="
+  "sig": "yxl+57n5cn25W2IQatJTyyn2ACj6eylxCayPjTNeTsTQlkIOh6TB6rctc+72akttCr+5QEFQj//FNuwBwLq7Bg=="
 }
