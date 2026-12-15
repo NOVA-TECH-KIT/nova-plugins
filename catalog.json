@@ -1,7 +1,7 @@
 {
   "catalog": {
     "v": 1,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "plugins": [
       {
         "id": "lyrics",
@@ -189,18 +189,18 @@
       },
       {
         "id": "pomodoro",
-        "version": "1.3.0",
-        "file": "pomodoro-1.3.0.nvl",
-        "size": 364474,
-        "sha256": "ae8b81ed4c740e10cf2fd5fff0fb500a1988d2d80924c9cb2e4a1c5becb45610",
+        "version": "1.4.0",
+        "file": "pomodoro-1.4.0.nvl",
+        "size": 366010,
+        "sha256": "b8fb911c9a9168e9ec552901d293372a8769ea6e09ac835128ac06e9286c20e5",
         "manifest": {
           "category": "productivity",
           "code": {
             "file": "pomodoro.dll",
-            "sha256": "7ff60318730e15ace8ded1781dd0b0d47310c46d8f540f1eefb603d548e33fff"
+            "sha256": "e4af1917006a0ff5b19abe820f1c06c9609b32273a881f8adfbcd10e6e0626e6"
           },
           "color": "#fb923c",
-          "date": "2026-12-01",
+          "date": "2026-12-15",
           "description": "Focus sessions on the island: 25 min of focus, a break, a long break after 4; reminders wait while you focus",
           "descriptionAr": "جولات تركيز واستراحات، وهدوء أثناء العمل",
           "developer": {
@@ -238,7 +238,7 @@
             "focus"
           ],
           "trust": "amertech",
-          "version": "1.3.0",
+          "version": "1.4.0",
           "widgets": [
             {
               "id": "focus",
@@ -250,7 +250,7 @@
             }
           ]
         },
-        "sig": "Y9QP7C9O7dtoCleQrSzk+19wtdXrldSWtzFpSnvWBRN0rvYR1LREYBFBHLQXqcHUjAwnKO7958llRi7AZ39QDw=="
+        "sig": "ait4Z8ZMKV6gVUbnAjPwd0z4v9P+E2hqYWFVFG4Uxrgq7F5l/B3UoZ1UEuUyxKBVoqSvhBUgi+HKKxpLQIpLDw=="
       },
       {
         "id": "tasks",
@@ -671,24 +671,24 @@
     ],
     "revoked": [],
     "app": {
-      "version": "1.12.9",
+      "version": "1.13.0",
       "files": [
         {
           "name": "nova.exe",
-          "file": "app/1.12.9/nova.exe",
-          "size": 4621312,
-          "sha256": "c1a2a8c2b4195a3b4daab02ccec47a2a93a25e22a89d4b3d6612ae69ca4a9dc1"
+          "file": "app/1.13.0/nova.exe",
+          "size": 4682752,
+          "sha256": "afa82ccabc662f7a1139b97e759415d5fe490950a920134b4e2888c7bbd319be"
         },
         {
           "name": "nova-plugin-host.exe",
-          "file": "app/1.12.9/nova-plugin-host.exe",
+          "file": "app/1.13.0/nova-plugin-host.exe",
           "size": 294912,
           "sha256": "5badb2e5070409aeb223ab5e56b0398f8beef2b02db07ef55f84c7fc690be246"
         }
       ],
-      "notes": "Nova Pro is here, with a 72-hour launch offer. Liquid Glass, Gaming mode, Taskbar view, One-click mode and the Bluetooth tab are Pro. Timer adds a stopwatch, and Lyrics gets a smaller island.",
-      "notesAr": "وصل Nova Pro، ومعه عرض إطلاق لمدة 72 ساعة. الزجاج السائل ووضع الألعاب وعرض شريط المهام والفتح بنقرة وتبويب البلوتوث من مزايا Pro. وأضيفت ساعة إيقاف إلى المؤقت، وصارت جزيرة الكلمات أصغر."
+      "notes": "The island on the side (Pro), Settings scroll, Pomodoro restart and thin-line mode, clearer activation, Liquid Glass fix, quieter notes.",
+      "notesAr": "الجزيرة على جانب الشاشة (Pro)، وتمرير الإعدادات، وإعادة البومودورو ووضع الخط الرفيع، وتفعيل أوضح، وإصلاح الزجاج السائل، وتنبيهات أهدأ."
     }
   },
-  "sig": "yxl+57n5cn25W2IQatJTyyn2ACj6eylxCayPjTNeTsTQlkIOh6TB6rctc+72akttCr+5QEFQj//FNuwBwLq7Bg=="
+  "sig": "kWq/JydZHBYxA4PcmoFFzTNsZ5G2BzZTxQmdYuqupp6PTkGlOY8izSpIgE9TxvGI0w9QSHOLG7ZbsP0Z/gL7AQ=="
 }
